@@ -39,7 +39,8 @@ Yeah the mirror was rubbish because the reflected laser was too dim and blurry a
 
 
 
-# Sprint/Cycle 2:
+# Sprint/Cycle 2: The Glass Prism
+![glass](https://upload.wikimedia.org/wikipedia/commons/b/bd/Dispersive_Prism_Illustration.jpg)
 
 ## Discover (Requirement gathering and analysis)
 
