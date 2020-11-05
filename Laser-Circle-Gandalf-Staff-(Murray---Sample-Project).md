@@ -14,31 +14,48 @@ I went with an Agile development methodology for making this project. This was t
 
 3. Budget: My budget isn't very large so Waterfall would be best to keep costs under control.... and THAT IS WHY I'm going with Agile! Honestly, if I look at the total cost I'll be like "HELL NO I'M NOT SPENDING MY OWN MONEY ON SCHOOL STUFF!". So best go with Agile where there are hundreds of small little costs that I can conveniently never add up in my head until the VISA bill comes in later, then I can negotiate with Rachel and she can buy some stuff on Amazon too so I don't feel so guilty. I'll just say something about it being for my favourite students who are so wonderful etc blah blah.
 
-# Sprint/Cycle 1:
+
+
+
+# Sprint/Cycle 1: Plastic Mirror Version
 
 ## Discover (Requirement gathering and analysis)
 
-I looked up other people doing this
+I looked up other people doing this. I think I have everything I need to make something like this. I'm not sure about doing two lasers or one.
 
 ![exa](https://preview.redd.it/ountbdd251q41.jpg?width=640&crop=smart&auto=webp&s=1a64e86cd4c7e6103d42521d608588b0788a0db1)
 
 ## Design 
 
+I needed something that could spin a laser so I used a 3V motor. I started off actually not spinning the laser but spinning a much smaller mirror on a piece of lego.
+
 ## Develop (Coding and Implementation.)
 
+I made the thing out of lego with the spinning mirror.
+
 ## Test
+
+Yeah the mirror was rubbish because the reflected laser was too dim and blurry and would some times be blocked by the frame of the holder.
+
 
 
 # Sprint/Cycle 2:
 
 ## Discover (Requirement gathering and analysis)
 
+I looked up mirrors and turns out they only reflect about 60% of the light. Apparently, this is why people use prisms and glass instead ina submarine periscope.
+
 ## Design 
+
+I designed a new version that uses a small glass prism instead.
 
 ## Develop (Coding and Implementation.)
 
+I made the prism prototype.
+
 ## Test
 
+After testing, it's a bit better but it's still being blocked by the frame. I think a need a new way of doing this. Back to the drawing board!
 
 
 
