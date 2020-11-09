@@ -8,3 +8,4 @@ Agile development was much better suited for us for these reasons;
  3) Agile gives us an opportunity to work closer with the project in a small team,
 
 The plan:
+To make a program that will take a picture of a piece of text and it will break up the words so it is easier to read for dyslexic people or people who have trouble reading
