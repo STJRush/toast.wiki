@@ -1,3 +1,6 @@
 # Mask-Up
 ## Pitch/Idea:A LED light up mask to illuminate your communication and brighten up your smile~ :100: 
-We went with the agile development methodology
+We went with the agile development methodology, which is the best for us because:
+1. It allows us to change our course and adapt the project on the go, this will give us a lot of room to experiment and tinker to achieve something we are both proud of.
+2. We are a small team of two which is the ideal circumstance for the agile development methodology.
+3. Being agile will also allow us to keep up with the ever evolving fashion industry.
