@@ -14,5 +14,5 @@ How we are going to do it:
 We will be using Python-tesseract which is an optical character recognition (OCR) tool for python. That will recognize and “read” the text embedded in images.
 
 Design:
-https://github.com/STJRush/toast/blob/master/images/coolpics.PNG
+https://github.com/STJRush/toast/blob/master/images/coolpics.png
 
