@@ -6,3 +6,4 @@ We went with the agile development methodology, which is the best for us because
 3. Being agile will also allow us to keep up with the ever evolving fashion industry.
 ### Discover
 ### Design
+![](https://raw.githubusercontent.com/STJRush/toast/master/images/GettyImages-1224326069-645x645.jpg)
