@@ -1,3 +1,5 @@
+f[handwash]https://github.com/STJRush/toast/blob/master/images/handwash.png
+
 My project will use a motion censor to detect when somebody puts their hands beneath a tap to start washing their hands and will start a timer which will display a timer that shows people how long they should be washing them.
 
 I'm going with an agile design approach. Why am I doing this?
