@@ -30,7 +30,7 @@ I looked up other people doing this. I think I have everything I need to make so
 I needed something that could spin a laser so I used a 3V motor. I started off actually not spinning the laser but spinning a much smaller mirror on a piece of lego.
 
 
-![spinny](https://github.com/STJRush/toast/blob/master/images/spinny.PNG)
+![spinny](https://github.com/STJRush/toast/blob/master/images/spinny.png)
 
 
 
