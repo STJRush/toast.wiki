@@ -6,3 +6,7 @@ We are going to do agile
 
 
  Our project is a vending machine that requires no touch for safety reasons. It is accessed through a sensor that you swipe,  
+
+
+
+![vendi](https://github.com/STJRush/toast/blob/master/images/vending%20machine%20cocept%201.png)
