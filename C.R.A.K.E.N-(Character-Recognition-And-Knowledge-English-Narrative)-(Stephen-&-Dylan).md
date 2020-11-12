@@ -15,3 +15,5 @@ We will be using Python-tesseract which is an optical character recognition (OCR
 
 Design:
 ![PI](https://github.com/STJRush/toast/blob/master/images/coolpics.PNG)
+
+https://raw.githubusercontent.com/STJRush/toast/master/images/coolpic.PNG
