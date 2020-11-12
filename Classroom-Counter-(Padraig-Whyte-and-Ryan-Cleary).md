@@ -11,5 +11,5 @@ Our first setup was with an LDR and a laser. We planned to have two LDRs on one 
 Our next setup is the Ultra Sonic Sensor setup. This setup already looks ten times better than the LDR one. We first learned how to wire an Ultra Sonic Sensor. We then realised that the Ultra Sonic Sensor measured distance. This meant that not only did we not need the Laser Pointers on the other side of the room, but we also wouldn't need the LDR or the multiple Raspberry Pis. So we took out the LDRs, the Buzzers, everything except the Ultra Sonic Sensor. Not only has we freed up tons of space on the Raspberry Pi and Breadboard, we'd also done about five classes of work in about ten minutes. Right now, we are preparing the second Ultra Sonic Sensor and setting up our counter.
 
 #Design
-![](IMAGE_3540.PNG)
+![](https://github.com/STJRush/toast/blob/master/images/IMG_3540.PNG)
 
