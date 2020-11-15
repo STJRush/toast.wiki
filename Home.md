@@ -30,6 +30,8 @@ If you want to change the image size, you can also paste using a simple HTML lin
 \<img src="https://github.com/STJRush/toast/blob/master/images/fricknLAZERS.gif" alt="drawing" width="600" />
 
 I've never been able to center this so if you find out, let me know
+
 <p align="center">
-  <img src="http://some_place.com/image.png" />
+  <img src="https://github.com/STJRush/toast/blob/master/images/fricknLAZERS.gif" alt="drawing" width="300" />
+
 </p>
