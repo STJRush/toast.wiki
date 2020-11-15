@@ -104,6 +104,8 @@ I removed as much weight as possible but gutting out holes in the centre.
   <img src="https://github.com/STJRush/toast/blob/master/images/LASERSPINv4.png" alt="drawing" width="400" />
 </p>
 
+I also designed and 3D printed a battery pack for 2 x AAA batteries.
+
 ## Develop/implentation
 
 The holes needed to be a big bigger so I had to use a file to widen them. After that the lasers fit just fine. I printed out a 3D laser pen clip so that I didn't have to hold down the buttons.
@@ -113,5 +115,7 @@ The holes needed to be a big bigger so I had to use a file to widen them. After 
 
 </p>
 
-## Develop/implentation
+## Testing
+
+It works fine yea but I've no idea how to put this on a hat. So I duct-taped it on to a staff. 
 
