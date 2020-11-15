@@ -134,5 +134,6 @@ Reflecting on the last design, I reckon the whole thing could be reduced in size
 
   <br>
   <img src="https://github.com/STJRush/toast/blob/master/images/LASERSPINv5.png" alt="drawing" width="400" />
-I went back to something that is more like the original paint diagram.
+   
+  I went back to something that is more like the original paint diagram.
 </p>
