@@ -26,4 +26,4 @@ In your Wiki, say why you are choosing this for your project (you can pick some 
 7. Save changes and admire your image in place.
 
 You can also paste using a simple HTML link eg.
-**<img src="https://github.com/STJRush/toast/blob/master/images/fricknLAZERS.gif" alt="drawing" width="600" />
+\<img src="https://github.com/STJRush/toast/blob/master/images/fricknLAZERS.gif" alt="drawing" width="600" />
