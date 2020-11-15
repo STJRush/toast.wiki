@@ -32,9 +32,10 @@ I looked up other people doing this. I think I have everything I need to make so
 I needed something that could spin a laser so I used a 3V motor. I started off actually not spinning the laser but spinning a much smaller mirror on a piece of lego.
 
 
-![spinny](https://github.com/STJRush/toast/blob/master/images/spinny.png)
+<p align="center">
+  <img src="https://github.com/STJRush/toast/blob/master/images/spinny.png" alt="drawing" width="100" />
 
-
+</p>
 
 ## Develop (Coding and Implementation.)
 
@@ -66,5 +67,8 @@ I made the prism prototype.
 After testing, it's a bit better but it's still being blocked by the frame. I think a need a new way of doing this. Back to the drawing board!
 
 
+<p align="center">
+  <img src="https://github.com/STJRush/toast/blob/master/images/spinny.png" alt="drawing" width="100" />
 
+</p>
 
