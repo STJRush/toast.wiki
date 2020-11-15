@@ -39,7 +39,7 @@ If you want to change the image size, you can also paste using a simple HTML lin
 You make a paragraph in HTML and then add the attribute align="center".
 
 
-`<p align="center">`
-  `<img src="https://github.com/STJRush/toast/blob/master/images/fricknLAZERS.gif" alt="drawing" width="100" />`
+`<p align="center">
+  <img src="https://github.com/STJRush/toast/blob/master/images/fricknLAZERS.gif" alt="drawing" width="100" />
 
-`</p>`
+</p>`
