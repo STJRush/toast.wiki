@@ -103,3 +103,15 @@ I removed as much weight as possible but gutting out holes in the centre.
   <br>
   <img src="https://github.com/STJRush/toast/blob/master/images/LASERSPINv4.png" alt="drawing" width="400" />
 </p>
+
+## Develop/implentation
+
+The holes needed to be a big bigger so I had to use a file to widen them. After that the lasers fit just fine. I printed out a 3D laser pen clip so that I didn't have to hold down the buttons.
+
+<p align="center">
+  <img src="https://github.com/STJRush/toast/blob/master/images/fricknLAZERS.gif" alt="drawing" width="400" />
+
+</p>
+
+## Develop/implentation
+
