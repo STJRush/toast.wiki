@@ -94,9 +94,12 @@ This time I'm going for a laser. After having some issues with vibration, I've d
 
 ## Design 
 
-I removed as much weight as possible but gutting out holes in the centre. Also, it now looks completely badass. 
+I removed as much weight as possible but gutting out holes in the centre. 
 
 <p align="center">
   <img src="https://github.com/STJRush/toast/blob/master/images/spinny.png" alt="drawing" width="400" />
-
+  <br>
+  Also, it now looks completely badass. 
+  <br>
+  <img src="https://github.com/STJRush/toast/blob/master/images/LASERSPINv4.png" alt="drawing" width="400" />
 </p>
