@@ -117,5 +117,22 @@ The holes needed to be a big bigger so I had to use a file to widen them. After 
 
 ## Testing
 
-It works fine yea but I've no idea how to put this on a hat. So I duct-taped it on to a staff. 
+It works fine yea but I've no idea how to put this on a hat. So I duct-taped it on to a staff. The two AAA batteries are not really powerful enough to spin it when you're moving and there's friction or wind resistance. I need a bigger battery pack.
 
+
+***
+
+# Sprint/Cycle 4: Fixed laser refined
+
+## Discover (Requirement gathering and analysis)
+
+Reflecting on the last design, I reckon the whole thing could be reduced in size and simplicity. If I can reduce the size, maybe the motor won't need to work so hard. What's really surprising is the friction and wind resistance. You forget that the faster the thing spings, the more drag. Actually it's worse than that. It seems to increase the drag force with the square of the speed. So double the speed, quadruple the force needed to overcome air resistance.
+
+## Design
+
+<p align="center">
+
+  <br>
+  <img src="https://github.com/STJRush/toast/blob/master/images/LASERSPINv5.png" alt="drawing" width="400" />
+I went back to something that is more like the original paint diagram.
+</p>
