@@ -7,6 +7,7 @@
 
 </p>
 
+## Development Methodology: Agile or Waterfall?
 
 I went with an Agile development methodology for making this project. This was the best fit for this project because:
 
@@ -21,7 +22,7 @@ I went with an Agile development methodology for making this project. This was t
 
 # Sprint/Cycle 1: Plastic Mirror Version
 
-## Discover (Requirement gathering and analysis)
+## Discover (Investigation & Planning)
 
 I looked up other people doing this. I think I have everything I need to make something like this. I'm not sure about doing two lasers or one.
 
@@ -44,9 +45,9 @@ I needed something that could spin a laser so I used a 3V motor. I started off a
 
 I made the thing out of lego with the spinning mirror.
 
-## Test
+## Testing (Evaluation)
 
-Yeah the mirror was rubbish because the reflected laser was too dim and blurry and would some times be blocked by the frame of the holder.
+I did a **FUNCIONAL TEST** of what I'd made. Yeah the mirror was rubbish because the reflected laser was too dim and blurry and would some times be blocked by the frame of the holder.
 
 ***
 
@@ -56,7 +57,7 @@ Yeah the mirror was rubbish because the reflected laser was too dim and blurry a
   <img src="https://upload.wikimedia.org/wikipedia/commons/b/bd/Dispersive_Prism_Illustration.jpg" alt="drawing" width="400" />
 </p>
 
-## Discover (Requirement gathering and analysis)
+## Discover (Investigation & Planning)
 
 <p align="center">
   <img src="https://www.online-sciences.com/wp-content/uploads/2015/04/periscope-10-300x162.gif" alt="drawing" width="400" />
@@ -78,9 +79,9 @@ I designed a new version that uses a small glass prism instead.
 
 I made the prism prototype.
 
-## Test
+## Testing (Evaluation)
 
-After testing, it's a bit better but it's still being blocked by the frame. Also, it's bloody terrifying to stand anywhere near. The sound of that prism spinning is disconcerting, to say the least. A sharp-edged block of glass spinning at 3000 rpm, only held on by some hot glue...I think a need a new way of doing this.
+I did a **FUNCIONAL TEST** of what I'd made. It's a bit better but it's still being blocked by the frame. Also, it's bloody terrifying to stand anywhere near. The sound of that prism spinning is disconcerting, to say the least. A sharp-edged block of glass spinning at 3000 rpm, only held on by some hot glue...I think a need a new way of doing this.
 
 Back to the drawing board!
 
@@ -88,11 +89,11 @@ Back to the drawing board!
 
 ***
 
-# Sprint/Cycle 3: Fixed laser Version
+# Sprint/Cycle 3: Fixed laser Version (Turned out to be the Beta Version of the Product)
 
 (there was kind of a version 2.5 where I added a resistor to slow the spinning down but I wasn't happy with the brightness still)
 
-## Discover (Requirement gathering and analysis)
+## Discover (Investigation & Planning)
 
 This time I'm going for a laser. After having some issues with vibration, I've decided to go with two lasers for balance. Also my glue work will never get it quite evenly balanced so I'm going to 3D print a mount for the lasers using Adobe 360 Fusion and my Junior Cert Tech Graphics SKILLZ.
 
@@ -120,9 +121,9 @@ The holes needed to be a big bigger so I had to use a file to widen them. After 
 
 </p>
 
-## Testing
+## Testing (Evaluation)
 
-It works fine yea but I've no idea how to put this on a hat. So I duct-taped it on to a staff. The two AAA batteries are not really powerful enough to spin it when you're moving and there's friction or wind resistance. I need a bigger battery pack.
+I did a **SYSTEM TEST** of what I'd made by bringing it into school and walking about. It works fine yea but I've no idea how to put this on a hat. So I duct-taped it on to a staff. The two AAA batteries are not really powerful enough to spin it when you're moving and there's friction or wind resistance. I need a bigger battery pack.
 
 
 ***
