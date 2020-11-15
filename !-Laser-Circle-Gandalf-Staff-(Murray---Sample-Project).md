@@ -33,7 +33,7 @@ I needed something that could spin a laser so I used a 3V motor. I started off a
 
 
 <p align="center">
-  <img src="https://github.com/STJRush/toast/blob/master/images/spinny.png" alt="drawing" width="100" />
+  <img src="https://github.com/STJRush/toast/blob/master/images/LASERv1.png" alt="drawing" width="400" />
 
 </p>
 
