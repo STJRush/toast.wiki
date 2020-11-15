@@ -4,7 +4,7 @@
 
 ![lasers](https://github.com/STJRush/toast/blob/master/images/fricknLAZERS.gif =100x20)
 
-<img src="drawing.jpg" alt="drawing" width="200"/>
+<img src="https://github.com/STJRush/toast/blob/master/images/fricknLAZERS.gif" alt="drawing" width="200"/>
 
 
 I went with an Agile development methodology for making this project. This was the best fit for this project because:
