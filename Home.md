@@ -2,7 +2,7 @@ Welcome to the toast wiki!
 
 # You're going to make your own project wiki page.
 
-## Task for your first lesson: NASA or SpaceX?
+## Lesson 1: NASA (Aaterfall) or SpaceX (Agile)?
 
 Watch this video and do the quiz:
 [https://edpuzzle.com/media/5eae8e2e9b8ab33f087cc02b](https://edpuzzle.com/media/5eae8e2e9b8ab33f087cc02b)
