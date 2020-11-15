@@ -58,6 +58,12 @@ I looked up mirrors and turns out they only reflect about 60% of the light. Appa
 
 I designed a new version that uses a small glass prism instead.
 
+
+<p align="center">
+  <img src="https://github.com/STJRush/toast/blob/master/images/LASERv2.png" alt="drawing" width="400" />
+
+</p>
+
 ## Develop (Coding and Implementation.)
 
 I made the prism prototype.
