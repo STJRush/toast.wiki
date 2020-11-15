@@ -25,7 +25,10 @@ I went with an Agile development methodology for making this project. This was t
 
 I looked up other people doing this. I think I have everything I need to make something like this. I'm not sure about doing two lasers or one.
 
-![exa](https://preview.redd.it/ountbdd251q41.jpg?width=640&crop=smart&auto=webp&s=1a64e86cd4c7e6103d42521d608588b0788a0db1)
+<p align="center">
+  <img src="https://preview.redd.it/ountbdd251q41.jpg?width=640&crop=smart&auto=webp&s=1a64e86cd4c7e6103d42521d608588b0788a0db1" alt="drawing" width="400" />
+
+</p>
 
 ## Design 
 
@@ -48,13 +51,15 @@ Yeah the mirror was rubbish because the reflected laser was too dim and blurry a
 ***
 
 # Sprint/Cycle 2: The Glass Prism
-![glass](https://upload.wikimedia.org/wikipedia/commons/b/bd/Dispersive_Prism_Illustration.jpg)
+
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/b/bd/Dispersive_Prism_Illustration.jpg" alt="drawing" width="400" />
+</p>
 
 ## Discover (Requirement gathering and analysis)
 
 <p align="center">
   <img src="https://www.online-sciences.com/wp-content/uploads/2015/04/periscope-10-300x162.gif" alt="drawing" width="400" />
-
 </p>
 
 I looked up mirrors and turns out they only reflect about 60% of the light. Apparently, this is why people use prisms and glass instead ina submarine periscope.
