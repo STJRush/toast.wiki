@@ -4,6 +4,9 @@ Welcome to the toast wiki!
 
 ## Task for your first lesson: NASA or SpaceX?
 
+Watch this video and do the quiz:
+[https://edpuzzle.com/media/5eae8e2e9b8ab33f087cc02b](https://edpuzzle.com/media/5eae8e2e9b8ab33f087cc02b)
+
 Choose a development methodology for your project, **Waterfall** or **Agile Development**.
 
 ![](https://cdn.softwaretestinghelp.com/wp-content/qa/uploads/2019/02/dev-methods-1.png)
