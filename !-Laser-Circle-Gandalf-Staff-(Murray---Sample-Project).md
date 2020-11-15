@@ -52,6 +52,11 @@ Yeah the mirror was rubbish because the reflected laser was too dim and blurry a
 
 ## Discover (Requirement gathering and analysis)
 
+<p align="center">
+  <img src="https://www.online-sciences.com/wp-content/uploads/2015/04/periscope-10-300x162.gif" alt="drawing" width="400" />
+
+</p>
+
 I looked up mirrors and turns out they only reflect about 60% of the light. Apparently, this is why people use prisms and glass instead ina submarine periscope.
 
 ## Design 
