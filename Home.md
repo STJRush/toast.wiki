@@ -50,13 +50,15 @@ You make a paragraph in HTML and then add the attribute align="center".
 
     </p>
 
+And while you're at it...
 
     <p align="center">
-      You can also do this with text!
+      You can also do this to center your text!
 
     </p>
 
+
 <p align="center">
-  You can also do this with text!
+  You can also do this to center your text!
 
 </p>
