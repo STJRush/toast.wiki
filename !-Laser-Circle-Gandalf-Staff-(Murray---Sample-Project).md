@@ -29,7 +29,7 @@ I looked up other people doing this. I think I have everything I need to make so
 
 ## Design 
 
-I needed something that could spin a laser so I used a 3V motor. I started off actually not spinning the laser but spinning a much smaller mirror on a piece of lego.
+I needed something that could spin a laser so I used a 3V motor. I started off actually not spinning the laser but spinning a much smaller mirror on a piece of an old camera tripod. 
 
 
 <p align="center">
