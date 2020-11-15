@@ -25,11 +25,13 @@ In your Wiki, say why you are choosing this for your project (you can pick some 
 6. In your groups Wiki Page, click the image icon (it's just under Preview) and paste the URL (the path) of your image in there. Give it an ALT name (this is optional but encouraged, it's for people reading the code and also for people who are visually impaired.)
 7. Save changes and admire your image in place.
 
-If you want to change the image size, you can also paste using a simple HTML link eg.
+# HOW DO YOU CHANGE THE SIZE OF THE IMAGE?
 
-\<img src="https://github.com/STJRush/toast/blob/master/images/fricknLAZERS.gif" alt="drawing" width="600" />
+Instead of using that image icon, you add in some HTML code with a width attribute.
 
-## HOW DO YOU GET IT TO GO IN THE MIDDLE LIKE THIS?
+    <img src="https://github.com/STJRush/toast/blob/master/images/fricknLAZERS.gif" alt="drawing" width="600" />
+
+# HOW DO YOU GET IT TO GO IN THE MIDDLE LIKE THIS?
 
 <p align="center">
   <img src="https://github.com/STJRush/toast/blob/master/images/fricknLAZERS.gif" alt="drawing" width="100" />
