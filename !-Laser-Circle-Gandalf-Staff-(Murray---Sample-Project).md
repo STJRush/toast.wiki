@@ -83,4 +83,10 @@ Back to the drawing board!
 
 ***
 
+# Sprint/Cycle 3: Fixed laser Version
 
+(there was kind of a version 2.5 where I added a resistor to slow the spinning down but I wasn't happy with the brightness still)
+
+## Discover (Requirement gathering and analysis)
+
+This time I'm going for a laser. After having some issues with vibration, I've decided to go with two lasers for balance. Also my glue work will never get it quite evenly balanced so I'm going to 3D print a mount for the lasers.
