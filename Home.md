@@ -2,6 +2,8 @@ Welcome to the toast wiki!
 
 # You're going to make your own project wiki page.
 
+***
+
 ## Lesson 1: NASA (Waterfall) or SpaceX (Agile)?
 
 Watch this video and do the quiz:
@@ -14,6 +16,8 @@ Choose a development methodology for your project, **Waterfall** or **Agile Deve
 ![Ups and Downs](https://www.researchgate.net/profile/Md_Shamsur_Rahim2/publication/329357135/figure/tbl1/AS:699313583845377@1543740759250/Comparison-of-the-advantages-and-disadvantages-of-the-plan-driven-and-agile-processes.png)
 
 In your Wiki, say why you are choosing this for your project (you can pick some of the green or orange reasons from above).
+
+***
 
 ## Lesson 2: Your first design sketch
 
