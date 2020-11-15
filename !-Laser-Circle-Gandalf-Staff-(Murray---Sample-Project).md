@@ -89,4 +89,14 @@ Back to the drawing board!
 
 ## Discover (Requirement gathering and analysis)
 
-This time I'm going for a laser. After having some issues with vibration, I've decided to go with two lasers for balance. Also my glue work will never get it quite evenly balanced so I'm going to 3D print a mount for the lasers.
+This time I'm going for a laser. After having some issues with vibration, I've decided to go with two lasers for balance. Also my glue work will never get it quite evenly balanced so I'm going to 3D print a mount for the lasers using Adobe 360 Fusion and my Junior Cert Tech Graphics SKILLZ.
+
+
+## Design 
+
+I removed as much weight as possible but gutting out holes in the centre. Also, it now looks completely badass. 
+
+<p align="center">
+  <img src="https://github.com/STJRush/toast/blob/master/images/spinny.png" alt="drawing" width="400" />
+
+</p>
