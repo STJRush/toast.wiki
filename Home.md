@@ -12,7 +12,7 @@ Choose a development methodology for your project, **Waterfall** or **Agile Deve
 
 In your Wiki, say why you are choosing this for your project (you can pick some of the green or orange reasons from above).
 
-## Task for your first lesson: NASA or SpaceX?
+## Lesson 2: Your first design sketch
 
 1. Draw a picture of your project in MS Paint
 2. Save it to the Desktop
