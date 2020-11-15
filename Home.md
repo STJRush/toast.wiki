@@ -49,3 +49,14 @@ You make a paragraph in HTML and then add the attribute align="center".
       <img src="https://github.com/STJRush/toast/blob/master/images/fricknLAZERS.gif" alt="drawing" width="100" />
 
     </p>
+
+
+    <p align="center">
+      You can also do this with text!
+
+    </p>
+
+<p align="center">
+  You can also do this with text!
+
+</p>
