@@ -17,7 +17,7 @@ I went with an Agile development methodology for making this project. This was t
 3. Budget: My budget isn't very large so Waterfall would be best to keep costs under control.... and THAT IS WHY I'm going with Agile! Honestly, if I look at the total cost I'll be like "HELL NO I'M NOT SPENDING MY OWN MONEY ON SCHOOL STUFF!". So best go with Agile where there are hundreds of small little costs that I can conveniently never add up in my head until the VISA bill comes in later, then I can negotiate with Rachel and she can buy some stuff on Amazon too so I don't feel so guilty. I'll just say something about it being for my favourite students who are so wonderful etc blah blah.
 
 
-
+***
 
 # Sprint/Cycle 1: Plastic Mirror Version
 
@@ -45,7 +45,7 @@ I made the thing out of lego with the spinning mirror.
 
 Yeah the mirror was rubbish because the reflected laser was too dim and blurry and would some times be blocked by the frame of the holder.
 
-
+***
 
 # Sprint/Cycle 2: The Glass Prism
 ![glass](https://upload.wikimedia.org/wikipedia/commons/b/bd/Dispersive_Prism_Illustration.jpg)
@@ -75,11 +75,12 @@ I made the prism prototype.
 
 ## Test
 
-After testing, it's a bit better but it's still being blocked by the frame. I think a need a new way of doing this. Back to the drawing board!
+After testing, it's a bit better but it's still being blocked by the frame. Also, it's bloody terrifying to stand anywhere near. The sound of that prism spinning is disconcerting, to say the least. A sharp-edged block of glass spinning at 3000 rpm, only held on by some hot glue...I think a need a new way of doing this.
+
+Back to the drawing board!
 
 
-<p align="center">
-  <img src="https://github.com/STJRush/toast/blob/master/images/spinny.png" alt="drawing" width="100" />
 
-</p>
+***
+
 
