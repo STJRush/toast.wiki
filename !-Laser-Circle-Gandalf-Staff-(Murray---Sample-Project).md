@@ -2,9 +2,7 @@
 
 ## Pitch/idea: A staff that draws a 2m social distancing circle on the ground USING SPINNING LASER POINTERS.
 
-![lasers](https://github.com/STJRush/toast/blob/master/images/fricknLAZERS.gif =100x20)
-
-<img src="https://github.com/STJRush/toast/blob/master/images/fricknLAZERS.gif" alt="drawing" width="200"/>
+<img src="https://github.com/STJRush/toast/blob/master/images/fricknLAZERS.gif" alt="drawing" width="400" align = center/>
 
 
 I went with an Agile development methodology for making this project. This was the best fit for this project because:
