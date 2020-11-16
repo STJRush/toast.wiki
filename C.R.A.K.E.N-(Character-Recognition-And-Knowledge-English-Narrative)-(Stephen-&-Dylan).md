@@ -14,6 +14,6 @@ Design:The design had to be quite small and easy enough to use so it is accessib
 
 ![Diagram1](https://raw.githubusercontent.com/STJRush/toast/master/images/coolpic2.0.png)
 
-Sprint 1: Installing Dependencies and Libraries
+# Sprint 1: Installing Dependencies and Libraries
 
 ![Code](https://raw.githubusercontent.com/STJRush/toast/master/images/2020-11-16-092020_1280x1024_scrot.png)
