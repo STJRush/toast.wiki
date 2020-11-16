@@ -5,7 +5,17 @@ We are going to do agile
 3. It is more flexible when designing allowing us to change when we need to 
 
 
- Our project is a vending machine that requires no touch for safety reasons. It is accessed through a sensor that you swipe,  
+ Our project is a vending machine that requires no touch for safety reasons. It is accessed through a sensor that you swipe, 
+
+# Discover
+
+## Design
+
+### Develope
+
+#### Test
+
+ 
 
 
 
