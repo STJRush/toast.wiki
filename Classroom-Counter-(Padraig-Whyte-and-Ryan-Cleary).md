@@ -14,8 +14,6 @@ For now we're just going to create a rough version using the breadboard as a mou
 
 ![](https://camo.githubusercontent.com/da567a241feab4f4adc6e13a1152d58e2be75c363681741ffe680f5229ba258d/68747470733a2f2f312e62702e626c6f6773706f742e636f6d2f2d413757766b5f4461566c6b2f576c3345735565566b77492f41414141414141412d6e382f5f33646a36422d445870413437716c55554750335752452d67787a4b3335444941434c63424741732f73313630302f6c64725f73656e736f725f62757a7a65725f62622e6a7067)
 
-https://camo.githubusercontent.com/da567a241feab4f4adc6e13a1152d58e2be75c363681741ffe680f5229ba258d/68747470733a2f2f312e62702e626c6f6773706f742e636f6d2f2d413757766b5f4461566c6b2f576c3345735565566b77492f41414141414141412d6e382f5f33646a36422d445870413437716c55554750335752452d67787a4b3335444941434c63424741732f73313630302f6c64725f73656e736f725f62757a7a65725f62622e6a7067
-
 ### Develop
 We set everything up pretty easily, just plugging everything into the breadboard for a quick test before moving forward
 
@@ -28,6 +26,8 @@ The test went horribly, the LDR wasn't sensitive enough and the laser was barely
 We had a look for some other options to use for our sensors and during a class where we learnt to set up Ultrasonic Sensors we realised that they might actually work for our project, they would be more accurate than a laser tripwire and would also only require one Raspberry Pi to set up
 
 ### Design
+We plan to use a similar method of set up to the first cycle by creating a rough version with a breadboard to check if Ultrasonic sensors will work for our project and check whether they are accurate enough to count students predictably 
+
 ![](https://github.com/STJRush/toast/blob/master/images/IMG_3540.PNG)
 
 ### Develop
