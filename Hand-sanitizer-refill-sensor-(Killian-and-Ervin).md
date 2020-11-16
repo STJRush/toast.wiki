@@ -4,6 +4,7 @@ Our idea is to make a device/system to measure how much hand sanitizer is left i
 
 # Design
 ![](https://www.maxbotix.com/wp-content/uploads/2017/12/Ultrasonic-Level-Sensor-2-600x800.png)
+![](https://imgur.com/a/1SM0n1D)
 
 ## Development Methodology: Agile or Waterfall?
 
