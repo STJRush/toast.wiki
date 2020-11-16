@@ -7,13 +7,13 @@ C.R.A.K.E.N is an OCR (Optical Character Recognition) device to assist users wit
  2) Agile development works better for the system integration of hardware giving us the ability to switch hardware mid project,
  3) Agile gives us an opportunity to work closer with the project in a small team,
 
-# Discover:
-
-
-Design:The design had to be quite small and easy enough to use so it is accessible to a range of different people. The design also required a camera as it was needed to scan the text to be able to break it down while all this needed to be connected to a PI.
 
 ![Diagram1](https://raw.githubusercontent.com/STJRush/toast/master/images/coolpic2.0.png)
 
 # Sprint 1: Installing Dependencies and Libraries
 
 ![Code](https://raw.githubusercontent.com/STJRush/toast/master/images/2020-11-16-092020_1280x1024_scrot.png)
+
+### Discover:
+
+Design:The design had to be quite small and easy enough to use so it is accessible to a range of different people. The design also required a camera as it was needed to scan the text to be able to break it down while all this needed to be connected to a PI.
