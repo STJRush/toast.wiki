@@ -20,4 +20,7 @@ We wanted to check the people coming in with the ultrasonic sensor and use then 
 
 ![fresh](https://github.com/STJRush/toast/blob/master/images/fresh%20hands.png)
 
+_DEVELOP_(coding and implementation)
+WE made our first proto type using an ultrasonic sensor and an light sensor and a buzzer to buzz if they don't use the hand sanitizer  
+
 
