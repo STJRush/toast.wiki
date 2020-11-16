@@ -8,7 +8,9 @@ We went with the agile development methodology, which is the best for us because
 ## Sprint/Cycle 1
 ### Discover (Investigation/Planning)
 We began our project by researching different methods for lighting up our mask. As well as look into the growing industry of light up fashion.
+
 ![](https://github.com/STJRush/toast/blob/master/images/Waterproof-Snowboard-Ski-LED-Costume1.gif?raw=true)
+![](https://github.com/STJRush/toast/blob/master/images/rainbow2.gif?raw=true)
 
 
 
