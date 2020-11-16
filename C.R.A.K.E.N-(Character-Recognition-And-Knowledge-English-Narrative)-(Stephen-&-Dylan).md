@@ -7,13 +7,13 @@ C.R.A.K.E.N is an OCR device to assist users with their education, independent r
  2) Agile development works better for the system integration of hardware giving us the ability to switch hardware mid project,
  3) Agile gives us an opportunity to work closer with the project in a small team,
 
-The plan:
+## The plan:
 To make a program that will take a picture of a piece of text and it will break up the words so it is easier to read for dyslexic people or people who have trouble reading
 
 How we are going to do it:
 We will be using Python-tesseract which is an optical character recognition (OCR) tool for python. That will recognize and “read” the text embedded in images.
 
-Discover:
+# Discover:
 
 
 Design:The design had to be quite small and easy enough to use so it is accessible to a range of different people. The design also required a camera as it was needed to scan the text to be able to break it down while all this needed to be connected to a PI.
