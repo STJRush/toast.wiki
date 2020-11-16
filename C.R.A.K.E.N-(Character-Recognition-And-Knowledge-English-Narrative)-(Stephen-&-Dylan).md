@@ -1,7 +1,7 @@
 # C.R.A.K.E.N (Character Recognition And Knowledge English Narrative) 
 C.R.A.K.E.N is an OCR device to assist users with their education, independent reading and genuine daily needs of the user who has dyslexia.
 
-Agile:#Hello
+Agile:# Hello
 Agile development was much better suited for us for these reasons;
  1) Agile works for cloud based integration of the user interface database allowing us to change cloud providers,
  2) Agile development works better for the system integration of hardware giving us the ability to switch hardware mid project,
