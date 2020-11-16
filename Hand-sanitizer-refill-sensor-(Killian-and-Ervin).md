@@ -5,7 +5,10 @@ Our idea is to make a device/system to measure how much hand sanitizer is left i
 # Design
 ![](https://www.maxbotix.com/wp-content/uploads/2017/12/Ultrasonic-Level-Sensor-2-600x800.png)
 ## Raspberry pi with the ultrasonic sensor
-![](https://i.imgur.com/1bqAfTj.jpg)
+![](https://i.imgur.com/1bqAfTj.jpg)" alt="drawing" width="400" />
+
+</p>
+
 
 ## Development Methodology: Agile or Waterfall?
 
