@@ -4,6 +4,7 @@ The aim of our project is to keep students and teachers safe in their classrooms
 ## How We Intend To Do It
 We plan on executing this project idea using two sensors at the door of choice that will count when a student enters and when a student leaves (e.g. If Sensor1 is passed and then Sensor2 is passed, add 1 Student. If Sensor2 is passed and then Sensor1 is passed, take away 1 Student.)
 
+
 ## Sprint/Cycle 1: LDR
 ### Discover
 We looked up how to set up a laser tripwire to use for our project at each door and we think we know well enough how to set it up from the tutorials we read. We plan to use a laser and an LDR to test for when the laser has been tripped
@@ -19,8 +20,15 @@ The test went horribly, the LDR wasn't sensitive enough and the laser was barely
 
 
 ## Sprint/Cycle 2: Ultra Sonic Sensor
-Our next setup is the Ultra Sonic Sensor setup. This setup already looks ten times better than the LDR one. We first learned how to wire an Ultra Sonic Sensor. We then realised that the Ultra Sonic Sensor measured distance. This meant that not only did we not need the Laser Pointers on the other side of the room, but we also wouldn't need the LDR or the multiple Raspberry Pis. So we took out the LDRs, the Buzzers, everything except the Ultra Sonic Sensor. Not only has we freed up tons of space on the Raspberry Pi and Breadboard, we'd also done about five classes of work in about ten minutes. Right now, we are preparing the second Ultra Sonic Sensor and setting up our counter.
+### Discover
+We had a look for some other options to use for our sensors and during a class where we learnt to set up Ultrasonic Sensors we realised that they might actually work for our project, they would be more accurate than a laser tripwire and would also only require one Raspberry Pi to set up
 
-#Design
+### Design
 ![](https://github.com/STJRush/toast/blob/master/images/IMG_3540.PNG)
+
+### Develop
+Setting up. the Ultrasonic sensors took a little bit to do but once done they were very accurate and we had hope they would work well for our project. We used Rovers that we found in the cupboard of the computer room as mounts for the Ultrasonic Sensors so we could establish a working code that will count the number of students crossing the sensors, or in this case our fingers. On the opposite side we set up cardboard boxes to give the Ultrasonic Sensors a default distance to expect (e.g. We can say if the distance is less than 10 which is where the cardboard box is there is probably somebody or something passing the sensors)
+
+### Test
+
 
