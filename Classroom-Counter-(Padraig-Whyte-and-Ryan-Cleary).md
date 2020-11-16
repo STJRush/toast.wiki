@@ -12,6 +12,10 @@ We looked up how to set up a laser tripwire to use for our project at each door 
 ### Design
 For now we're just going to create a rough version using the breadboard as a mount to test if we can go ahead with using a tripwire as the main sensor for our project, we need to check if the laser pointer we have is strong enough and check if the LDR will sense the laser consistently enough to be predictable
 
+![](https://camo.githubusercontent.com/da567a241feab4f4adc6e13a1152d58e2be75c363681741ffe680f5229ba258d/68747470733a2f2f312e62702e626c6f6773706f742e636f6d2f2d413757766b5f4461566c6b2f576c3345735565566b77492f41414141414141412d6e382f5f33646a36422d445870413437716c55554750335752452d67787a4b3335444941434c63424741732f73313630302f6c64725f73656e736f725f62757a7a65725f62622e6a7067)
+
+https://camo.githubusercontent.com/da567a241feab4f4adc6e13a1152d58e2be75c363681741ffe680f5229ba258d/68747470733a2f2f312e62702e626c6f6773706f742e636f6d2f2d413757766b5f4461566c6b2f576c3345735565566b77492f41414141414141412d6e382f5f33646a36422d445870413437716c55554750335752452d67787a4b3335444941434c63424741732f73313630302f6c64725f73656e736f725f62757a7a65725f62622e6a7067
+
 ### Develop
 We set everything up pretty easily, just plugging everything into the breadboard for a quick test before moving forward
 
