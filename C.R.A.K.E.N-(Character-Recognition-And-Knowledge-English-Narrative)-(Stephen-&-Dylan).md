@@ -13,6 +13,9 @@ To make a program that will take a picture of a piece of text and it will break 
 How we are going to do it:
 We will be using Python-tesseract which is an optical character recognition (OCR) tool for python. That will recognize and “read” the text embedded in images.
 
+Discover:
+
+
 Design:
 
 ![spinny](https://raw.githubusercontent.com/STJRush/toast/master/images/coolpic2.0.png)
