@@ -8,13 +8,13 @@ We plan on executing this project idea using two sensors at the door of choice t
 ### Discover
 We looked up how to set up a laser tripwire to use for our project at each door and we think we know well enough how to set it up from the tutorials we read. We plan to use a laser and an LDR to test for when the laser has been tripped
 
-###Design
+### Design
 For now we're just going to create a rough version using the breadboard as a mount to test if we can go ahead with using a tripwire as the main sensor for our project, we need to check if the laser pointer we have is strong enough and check if the LDR will sense the laser consistently enough to be predictable
 
-###Develop
+### Develop
 We set everything up pretty easily, just plugging everything into the breadboard for a quick test before moving forward
 
-###Test
+### Test
 The test went horribly, the LDR wasn't sensitive enough and the laser was barely visible because the Raspberry Pi couldn't provide enough power to it, we thought about buying a more powerful laser to use for our tripwire but decided against it, we also realised that to make this project we would need to set up two Raspberry Pis and two LDRs/Laser pointers. We thought this would be too many variables to ensure a predictable and accurate system so moved on to our next cycle
 
 
