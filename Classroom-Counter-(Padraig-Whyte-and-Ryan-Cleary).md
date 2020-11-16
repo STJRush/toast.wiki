@@ -30,5 +30,5 @@ We had a look for some other options to use for our sensors and during a class w
 Setting up. the Ultrasonic sensors took a little bit to do but once done they were very accurate and we had hope they would work well for our project. We used Rovers that we found in the cupboard of the computer room as mounts for the Ultrasonic Sensors so we could establish a working code that will count the number of students crossing the sensors, or in this case our fingers. On the opposite side we set up cardboard boxes to give the Ultrasonic Sensors a default distance to expect (e.g. We can say if the distance is less than 10 which is where the cardboard box is there is probably somebody or something passing the sensors)
 
 ### Test
-
+During the testing of our project we struggled temporarily to get sensor 2 to display its reading as well as reading both sensors simultaneously however we realised this was an issue within the code and resolved it, from there we just tried to get the student counter to count accurately.
 
