@@ -4,6 +4,14 @@ We went with the agile development methodology, which is the best for us because
 1. It allows us to change our course and adapt the project on the go, this will give us a lot of room to experiment and tinker to achieve something we are both proud of.
 2. We are a small team of two which is the ideal circumstance for the agile development methodology.
 3. Being agile will also allow us to keep up with the ever evolving fashion industry.
+
+## Sprint/Cycle 1
+### Discover (Investigation/Planning)
+We began our project by researching different methods for lighting up our mask. 
+
+
+
+
 ### Discover
 ### Design
 ![](https://raw.githubusercontent.com/STJRush/toast/master/images/GettyImages-1224326069-645x645.jpg)
