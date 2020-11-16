@@ -1,5 +1,5 @@
 # C.R.A.K.E.N (Character Recognition And Knowledge English Narrative) 
-C.R.A.K.E.N is an OCR device to assist users with their education, independent reading and genuine daily needs of the user who has dyslexia.
+C.R.A.K.E.N is an OCR (Optical Character Recognition) device to assist users with their education, independent reading and genuine daily needs of the user who has dyslexia. Through the use of OCR with 'PyTesseract' the program is able to parse text from a page using a camera and break it up into syllables for a user that may be troubled with reading to read a text from a page or web page much easier.
 
 # Agile:
 **Agile development was much better suited for us for these reasons;**
@@ -7,19 +7,13 @@ C.R.A.K.E.N is an OCR device to assist users with their education, independent r
  2) Agile development works better for the system integration of hardware giving us the ability to switch hardware mid project,
  3) Agile gives us an opportunity to work closer with the project in a small team,
 
-## The plan:
-To make a program that will take a picture of a piece of text and it will break up the words so it is easier to read for dyslexic people or people who have trouble reading
-
-## How we are going to do it:
-We will be using Python-tesseract which is an optical character recognition (OCR) tool for python. That will recognize and “read” the text embedded in images.
-
 # Discover:
 
 
 Design:The design had to be quite small and easy enough to use so it is accessible to a range of different people. The design also required a camera as it was needed to scan the text to be able to break it down while all this needed to be connected to a PI.
 
-![spinny](https://raw.githubusercontent.com/STJRush/toast/master/images/coolpic2.0.png)
+![Diagram1](https://raw.githubusercontent.com/STJRush/toast/master/images/coolpic2.0.png)
 
 Sprint 1: Installing Dependencies and Libraries
 
-![code](https://raw.githubusercontent.com/STJRush/toast/master/images/2020-11-16-092020_1280x1024_scrot.png)
+![Code](https://raw.githubusercontent.com/STJRush/toast/master/images/2020-11-16-092020_1280x1024_scrot.png)
