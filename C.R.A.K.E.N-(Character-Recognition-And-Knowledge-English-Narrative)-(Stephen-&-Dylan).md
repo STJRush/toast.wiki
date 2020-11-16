@@ -10,7 +10,7 @@ C.R.A.K.E.N is an OCR device to assist users with their education, independent r
 ## The plan:
 To make a program that will take a picture of a piece of text and it will break up the words so it is easier to read for dyslexic people or people who have trouble reading
 
-How we are going to do it:
+## How we are going to do it:
 We will be using Python-tesseract which is an optical character recognition (OCR) tool for python. That will recognize and “read” the text embedded in images.
 
 # Discover:
