@@ -8,3 +8,13 @@ Our idea is to make a device/system to measure how much hand sanitizer is left i
 
 ## Development Methodology: Agile or Waterfall?
 
+We went with an Agile development methodology for making this project. This was the best fit for this project because:
+
+1. Agile works well for small groups. We are a group of 2.
+
+2.
+
+
+
+
+
