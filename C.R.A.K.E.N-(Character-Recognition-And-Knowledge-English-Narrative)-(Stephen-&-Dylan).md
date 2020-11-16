@@ -15,4 +15,4 @@ We will be using Python-tesseract which is an optical character recognition (OCR
 
 Design:
 
-![spinny](https://github.com/STJRush/toast/blob/master/images/coolpic.png)
+![spinny](https://raw.githubusercontent.com/STJRush/toast/master/images/coolpic2.0.png)
