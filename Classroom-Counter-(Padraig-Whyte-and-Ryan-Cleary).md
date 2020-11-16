@@ -1,10 +1,19 @@
 # THE IDEA
-The idea of this project is to count the amount of students entering a room and letting the teacher know when there are too many students.
+The aim of our project is to keep students and teachers safe in their classrooms by enforcing the class limit for students, letting the teacher know if there are too many people in the classroom via LED display or audible buzzer alert.
 
 ## How We Intend To Do It
-The way we plan on doing it is by having two sensors at the door that will count when a student enters and leaves(I.E.  If Sensor1 is passed and then Sensor2 is passed then add 1 Student. If Sensor2 is passed and then Sensor1 is passed then take away 1 Student.)
+We plan on executing this project idea using two sensors at the door of choice that will count when a student enters and when a student leaves (e.g. If Sensor1 is passed and then Sensor2 is passed, add 1 Student. If Sensor2 is passed and then Sensor1 is passed, take away 1 Student.)
 
 ## Sprint/Cycle 1: LDR
+### Discover
+
+###Design
+
+###Develop
+
+###Test
+
+###
 Our first setup was with an LDR and a laser. We planned to have two LDRs on one side of the door and then two laser pointers on the other side. We encountered problems early on, such as the LDR not picking up the laser or the laser not being strong enough. We also soon came to the realisation that this whole setup would require two and possibly three Raspberry Pis. This would also lead to us needing to be able to connect the all the Raspberry Pis to each other which would just be even more unnecessary work. We then decided to switch it up.
 
 ## Sprint/Cycle 2: Ultra Sonic Sensor
