@@ -43,8 +43,11 @@ I needed something that could spin a laser so I used a 3V motor. I started off a
 
 ## Develop (Coding and Implementation.)
 
-I made the thing out of lego with the spinning mirror.
+I made the thing out of metal stand with the spinning mirror.
 
+<p align="center">
+  <img src="https://github.com/STJRush/toast/blob/master/images/mirror.png" alt="drawing" width="400" />
+</p>
 ## Testing (Evaluation)
 
 I did a **FUNCIONAL TEST** of what I'd made. Yeah the mirror was rubbish because the reflected laser was too dim and blurry and would some times be blocked by the frame of the holder.
@@ -79,13 +82,16 @@ I designed a new version that uses a small glass prism instead.
 
 I made the prism prototype.
 
+
 ## Testing (Evaluation)
 
 I did a **FUNCIONAL TEST** of what I'd made. It's a bit better but it's still being blocked by the frame. Also, it's bloody terrifying to stand anywhere near. The sound of that prism spinning is disconcerting, to say the least. A sharp-edged block of glass spinning at 3000 rpm, only held on by some hot glue...I think a need a new way of doing this.
 
 Back to the drawing board!
 
-
+<p align="center">
+  <img src="https://github.com/STJRush/toast/blob/master/images/prisim.png" alt="drawing" width="400" />
+</p>
 
 ***
 
