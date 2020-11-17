@@ -82,6 +82,11 @@ I designed a new version that uses a small glass prism instead.
 
 I made the prism prototype.
 
+<p align="center">
+  <img src="https://github.com/STJRush/toast/blob/master/images/mirror.PNG" alt="drawing" width="400" />
+
+</p>
+
 
 ## Testing (Evaluation)
 
