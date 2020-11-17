@@ -99,7 +99,7 @@ I did a **FUNCIONAL TEST** of what I'd made. It's a bit better but it's still be
 Back to the drawing board!
 
 <p align="center">
-  <img src="https://github.com/STJRush/toast/blob/master/images/prisim.png" alt="drawing" width="400" />
+  <img src="https://github.com/STJRush/toast/blob/master/images/prisim.PNG" alt="drawing" width="400" />
 </p>
 
 ***
