@@ -45,9 +45,13 @@ I needed something that could spin a laser so I used a 3V motor. I started off a
 
 I made the thing out of metal stand with the spinning mirror.
 
+
 <p align="center">
-  <img src="https://github.com/STJRush/toast/blob/master/images/mirror.png" alt="drawing" width="400" />
+  <img src="https://github.com/STJRush/toast/blob/master/images/mirror.PNG" alt="drawing" width="400" />
+
 </p>
+
+
 ## Testing (Evaluation)
 
 I did a **FUNCIONAL TEST** of what I'd made. Yeah the mirror was rubbish because the reflected laser was too dim and blurry and would some times be blocked by the frame of the holder.
@@ -83,7 +87,7 @@ I designed a new version that uses a small glass prism instead.
 I made the prism prototype.
 
 <p align="center">
-  <img src="https://github.com/STJRush/toast/blob/master/images/mirror.PNG" alt="drawing" width="400" />
+  <img src="https://github.com/STJRush/toast/blob/master/images/LASERv1.png" alt="drawing" width="400" />
 
 </p>
 
