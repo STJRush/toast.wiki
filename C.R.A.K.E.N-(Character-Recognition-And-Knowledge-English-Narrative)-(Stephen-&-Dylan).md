@@ -21,5 +21,4 @@ The design had to be quite small and easy enough to use so it is accessible to a
 
 # Testing (Evaluation)
 A work in progress
-
 ![code](https://raw.githubusercontent.com/STJRush/toast/master/images/code.jpg)
