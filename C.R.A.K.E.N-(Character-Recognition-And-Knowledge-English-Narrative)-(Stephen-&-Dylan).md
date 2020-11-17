@@ -16,4 +16,4 @@ C.R.A.K.E.N is an OCR (Optical Character Recognition) device to assist users wit
 ### Discover:
 C.R.A.K.E.N needed to begin with an early proof of concept to show us that a Raspberry Pi meets the necessary requirements to perform OCR operations on board. We initially set out by creating a virtual prototype and
 
-# Design:### The design had to be quite small and easy enough to use so it is accessible to a range of different people. The design also required a camera as it was needed to scan the text to be able to break it down while all this needed to be connected to a PI.
+# Design:### ### ### ### ### The design had to be quite small and easy enough to use so it is accessible to a range of different people. The design also required a camera as it was needed to scan the text to be able to break it down while all this needed to be connected to a PI.
