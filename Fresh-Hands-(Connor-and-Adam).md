@@ -8,6 +8,8 @@ we chose this method because
 
 2. It suits small groups well and since we are a group of two we are quite a small group
 
+**_SPRINT/CYCLE 1_**
+
 _DISCOVER_(investigation & planning)
 
 We looked up other people trying to make a sensor similar to ours and we think this is going to work well with what we want to do
