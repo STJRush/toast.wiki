@@ -13,7 +13,7 @@ C.R.A.K.E.N is an OCR (Optical Character Recognition) device to assist users wit
 # Sprint 1: Virtual Prototyping and Early Development 
 ![Code](https://raw.githubusercontent.com/STJRush/toast/master/images/2020-11-16-092020_1280x1024_scrot.png)
 
-### Discover:
+# ### Discover:
 C.R.A.K.E.N needed to begin with an early proof of concept to show us that a Raspberry Pi meets the necessary requirements to perform OCR operations on board. We initially set out by creating a virtual prototype and
 
 # Design: 
