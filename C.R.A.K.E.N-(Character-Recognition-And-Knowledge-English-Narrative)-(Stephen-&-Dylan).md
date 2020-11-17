@@ -18,3 +18,6 @@ C.R.A.K.E.N needed to begin with an early proof of concept to show us that a Ras
 
 # Design: 
 The design had to be quite small and easy enough to use so it is accessible to a range of different people. The design also required a camera as it was needed to scan the text to be able to break it down while all this needed to be connected to a PI.
+
+# Testing (Evaluation)
+A work in progress
