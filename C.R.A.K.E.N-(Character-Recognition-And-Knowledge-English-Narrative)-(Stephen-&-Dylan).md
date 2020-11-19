@@ -8,7 +8,7 @@ C.R.A.K.E.N is an OCR (Optical Character Recognition) device to assist users wit
  3) Agile gives us an opportunity to work closer with the project in a small team,
 
 
-![Diagram1](https://raw.githubusercontent.com/STJRush/toast/master/images/coolpic2.0.png)
+
 
 # Sprint 1: Virtual Prototyping and Early Development 
 ![Code](https://raw.githubusercontent.com/STJRush/toast/master/images/2020-11-16-092020_1280x1024_scrot.png)
