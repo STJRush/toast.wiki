@@ -28,6 +28,7 @@ A work in progress
 
 
 # Background:
+A picture of one of the tasks we done in the background to plan out and make the project
 ![flow](https://raw.githubusercontent.com/STJRush/toast/master/images/process%20flow.png)
 
 
