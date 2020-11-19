@@ -25,7 +25,6 @@ The design had to be quite small and easy enough to use so it is accessible to a
 ![Diagram1](https://raw.githubusercontent.com/STJRush/toast/master/images/coolpic2.0.png)
 
 # Testing (Evaluation)
-A work in progress
 ![code](https://raw.githubusercontent.com/STJRush/toast/master/images/2020-11-19-092418_1280x1024_scrot.png)
 
 Success!!! C.R.A.K.E.N successfully translated text from our appropriately named “pleasework.png” image to a text file locally. The objective of this task was simply to test our program and equipment and then push it to failure...which didn’t take a lot to accomplish. The program ran OCR on three lines of text and then a string of numbers, the text, grammar and punctual ran perfectly citing no issues however the string of numbers returned with some skewed results. C.R.A.K.E.N found it difficult to process numbers, this issue however should not be relevant as all we plan on processing is text. 
@@ -33,8 +32,9 @@ Success!!! C.R.A.K.E.N successfully translated text from our appropriately named
 
 
 # Background:
-A picture of one of the tasks we done in the background to plan out and make the project
 ![flow](https://raw.githubusercontent.com/STJRush/toast/master/images/process%20flow.png)
+
+OCR is really simple and works on the same basis on AI with the same terminology and training of models. With PyTesseract you are calling a pre-made model to run processing however what you give it and what it outputs is all yours. The above chart demonstrates the process of how C.R.A.K.E.N goes from some text within an image, to the text within said image within an editable text file. 
 
 
 
