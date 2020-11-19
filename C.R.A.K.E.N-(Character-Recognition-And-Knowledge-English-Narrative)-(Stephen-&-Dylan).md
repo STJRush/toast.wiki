@@ -13,6 +13,9 @@ C.R.A.K.E.N is an OCR (Optical Character Recognition) device to assist users wit
 # Sprint 1: Virtual Prototyping and Early Development 
 ![Code](https://raw.githubusercontent.com/STJRush/toast/master/images/2020-11-16-092020_1280x1024_scrot.png)
 
+## Objective: 
+The first objective for our first sprint was to create all dependencies needed to run our character recognition and to secondly develop a first early prototype that could crudely read a text regardless of accuracy. This would act as our base model that we would build on. It is for this reason we chose to use the “Agile” development style as it allowed us to build on top of older models and improve their accuracy and roll back models where needed in the event of issues.
+
 # Discover:
 C.R.A.K.E.N needed to begin with an early proof of concept to show us that a Raspberry Pi meets the necessary requirements to perform OCR operations on board. We initially set out by creating a virtual prototype and
 
