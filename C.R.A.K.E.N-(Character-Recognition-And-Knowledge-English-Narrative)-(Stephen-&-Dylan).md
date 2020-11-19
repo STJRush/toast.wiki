@@ -32,12 +32,12 @@ Success!!! C.R.A.K.E.N successfully translated text from our appropriately named
 
 
 # Background:
-![flow](https://raw.githubusercontent.com/STJRush/toast/master/images/process%20flow.png)
+![flow](https://raw.githubusercontent.com/STJRush/toast/master/images/9E55AE7B-995B-467D-B13F-7C23CBA6F251.png)
 
 OCR is really simple and works on the same basis on AI with the same terminology and training of models. With PyTesseract you are calling a pre-made model to run processing however what you give it and what it outputs is all yours. The above chart demonstrates the process of how C.R.A.K.E.N goes from some text within an image, to the text within said image within an editable text file. 
 
 
-
+https://github.com/STJRush/toast/blob/master/images/9E55AE7B-995B-467D-B13F-7C23CBA6F251.png
 
 
 
