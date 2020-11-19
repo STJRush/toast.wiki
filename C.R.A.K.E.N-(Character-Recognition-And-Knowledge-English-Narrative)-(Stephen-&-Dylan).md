@@ -3,6 +3,7 @@ C.R.A.K.E.N is an OCR (Optical Character Recognition) device to assist users wit
 
 # Key:
 **OCR** = Optical Character Recognition
+
 **CV2** = OpenCV (Open Source Computer Vision Library)
 
 # Agile:
