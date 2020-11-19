@@ -39,7 +39,7 @@ A picture of one of the tasks we done in the background to plan out and make the
 
 
 
-# Sprint 2: Virtual Prototyping and Early Development 
+# Sprint 2: Accuracy Improvements and Bigger Challenges
 
 
 
