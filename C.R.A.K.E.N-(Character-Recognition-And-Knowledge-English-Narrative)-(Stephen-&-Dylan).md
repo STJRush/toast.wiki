@@ -28,6 +28,7 @@ A work in progress
 
 
 # Background:
+![flow](https://raw.githubusercontent.com/STJRush/toast/master/images/process%20flow.png)
 
 
 
