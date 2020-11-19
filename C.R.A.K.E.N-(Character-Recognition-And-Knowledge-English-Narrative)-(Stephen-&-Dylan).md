@@ -1,6 +1,9 @@
 # C.R.A.K.E.N (Character Recognition And Knowledge English Narrative) 
 C.R.A.K.E.N is an OCR (Optical Character Recognition) device to assist users with their education, independent reading, and genuine daily needs of the user who has dyslexia. Through the use of OCR with 'PyTesseract', the program is able to parse text from a page using a camera and break it up into syllables for a user that may be troubled with reading to read a text from a page or web page much easier.
 
+# Key:
+**OCR** = Optical Character Recognition
+
 # Agile:
 **Agile development was much better suited for us for these reasons;**
  1) Agile works for cloud-based integration of the user interface database allowing us to change cloud providers,
@@ -17,10 +20,10 @@ C.R.A.K.E.N is an OCR (Optical Character Recognition) device to assist users wit
 The first objective for our first sprint was to create all dependencies needed to run our character recognition and to secondly develop a first early prototype that could crudely read a text regardless of accuracy. This would act as the base model that we would build on. It is, for this reason, we chose to use the “Agile” development style as it allowed us to build on top of older models and improve their accuracy and roll back models where needed in the event of issues.
 
 # Discover:
-C.R.A.K.E.N needed to begin with an early proof of concept to show us that a Raspberry Pi meets the necessary requirements to perform OCR operations on board. We initially set out by creating a virtual prototype and
+C.R.A.K.E.N needed to begin with an early proof of concept to show us that a Raspberry Pi meets the necessary requirements to perform OCR operations onboard a Pi. We initially set out by creating a virtual model setup to run character recognition from a local image on board. The need for this was critical as the final program would be pulling the image from the mounted cameras directory and running it in the OCR program. If this part didn't function correctly the OCR program wouldn't be able to locate an image to run and as a result, kill the program.
 
 # Design: 
-The design had to be quite small and easy enough to use so it is accessible to a range of different people. The design also required a camera as it was needed to scan the text to be able to break it down while all this needed to be connected to a PI.
+The Raspberry Pi is more than capable of running basic OCR on 
 
 ![Diagram1](https://raw.githubusercontent.com/STJRush/toast/master/images/coolpic2.0.png)
 
