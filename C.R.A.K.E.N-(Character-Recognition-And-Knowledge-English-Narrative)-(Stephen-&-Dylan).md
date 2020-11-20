@@ -6,6 +6,8 @@ C.R.A.K.E.N is an OCR (Optical Character Recognition) device to assist users wit
 
 **CV2** = OpenCV (Open Source Computer Vision Library)
 
+**LSTM** = Long Short-Term Memory
+
 # Agile:
 **Agile development was much better suited for us for these reasons;**
  1) Agile works for cloud-based integration of the user interface database allowing us to change cloud providers,
