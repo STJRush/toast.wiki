@@ -2,6 +2,7 @@
 C.R.A.K.E.N is an OCR (Optical Character Recognition) device to assist users with their education, independent reading, and genuine daily needs of the user who has dyslexia. Through the use of OCR with 'PyTesseract', the program is able to parse text from a page using a camera and break it up into syllables for a user that may be troubled with reading to read a text from a page or web page much easier.
 
 # Key:
+Programming much like rocket science has way too many acronyms to count, like what's a COPV or MVac-1D anyway? So here's a short and helpful key:
 **OCR** = Optical Character Recognition
 
 **CV2** = OpenCV (Open Source Computer Vision Library)
