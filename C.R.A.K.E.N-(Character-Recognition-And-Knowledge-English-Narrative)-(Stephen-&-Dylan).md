@@ -3,6 +3,7 @@ C.R.A.K.E.N is an OCR (Optical Character Recognition) device to assist users wit
 
 # Key:
 Programming much like rocket science has way too many acronyms to count, like what's a COPV or MVac-1D anyway? So here's a short and helpful key:
+
 **OCR** = Optical Character Recognition
 
 **CV2** = OpenCV (Open Source Computer Vision Library)
