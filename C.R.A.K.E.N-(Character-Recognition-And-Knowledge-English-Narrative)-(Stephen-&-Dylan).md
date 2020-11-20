@@ -51,8 +51,9 @@ Pictured above is the aforementioned test article that we used to run our first 
 OCR is really simple and works on the same basis on AI with the same terminology and training of models. With PyTesseract you are calling a pre-made model to run processing however what you give it and what it outputs is all yours. The above chart demonstrates the process of how C.R.A.K.E.N goes from some text within an image, to the text within a said image within an editable text file. 
 
 # Summary, Takeaways, Data, and Next Steps - Sprint 1
-**Takeaways* **
-We received an abundance of data from our first sprint test. The most important takeaways being that the OCR program runs at a fixed resolution and to run optimally needs to be given the images DPI when running. This much like the issue with our numerical data is not a critical issue as the program is still able to healthily run processing and produce an accurate text file to the image input. 
+### Takeaways
+
+The most important takeaways being that the OCR program runs at a fixed resolution and to run optimally needs to be given the images DPI when running. This much like the issue with our numerical data is not a critical issue as the program is still able to healthily run processing and produce an accurate text file to the image input. Another takeaway is that the final executable program needs to provide the program with the image's full path in order for the OCR program to find it.
 
 # Sprint 2: Accuracy Improvements and Bigger Challenges
 
