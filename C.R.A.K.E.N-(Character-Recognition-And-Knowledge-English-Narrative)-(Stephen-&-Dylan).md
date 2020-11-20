@@ -1,5 +1,5 @@
 # C.R.A.K.E.N (Character Recognition And Knowledge English Narrative) 
-C.R.A.K.E.N is an OCR (Optical Character Recognition) device to assist users with their education, independent reading, and genuine daily needs of the user who has dyslexia. Through the use of OCR with 'PyTesseract', the program is able to parse text from a page using a camera and break it up into syllables for a user that may be troubled with reading to read a text from a page or web page much easier.
+C.R.A.K.E.N is an OCR (Optical Character Recognition) device to assist people with education, independent reading, and daily needs if they are suffering from Dyslexia or Dyspraxia. Through the use of OCR with 'PyTesseract', the program is able to parse text from a page using a camera and break it up into syllables for a user that may be troubled with reading to read a text from a page or web page much easier.
 
 # Key:
 Programming much like rocket science has way too many acronyms to count, like what's a COPV or MVac-1D anyway? So here's a short and helpful key:
@@ -9,6 +9,8 @@ Programming much like rocket science has way too many acronyms to count, like wh
 **CV2** = OpenCV (Open Source Computer Vision Library)
 
 **LSTM** = Long Short-Term Memory
+
+**DPI** = Dots Per Inch
 
 # Agile:
 **Agile development was much better suited for us for these reasons;**
@@ -48,8 +50,9 @@ Pictured above is the aforementioned test article that we used to run our first 
 
 OCR is really simple and works on the same basis on AI with the same terminology and training of models. With PyTesseract you are calling a pre-made model to run processing however what you give it and what it outputs is all yours. The above chart demonstrates the process of how C.R.A.K.E.N goes from some text within an image, to the text within a said image within an editable text file. 
 
-# Summary, Takeaways, and Data - Sprint 1
-
+# Summary, Takeaways, Data, and Next Steps - Sprint 1
+**Takeaways* **
+We received an abundance of data from our first sprint test. The most important takeaways being that the OCR program runs at a fixed resolution and to run optimally needs to be given the images DPI when running. This much like the issue with our numerical data is not a critical issue as the program is still able to healthily run processing and produce an accurate text file to the image input. 
 
 # Sprint 2: Accuracy Improvements and Bigger Challenges
 
