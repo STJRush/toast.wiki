@@ -28,7 +28,7 @@ C.R.A.K.E.N needed to begin with an early proof of concept to show us that a Ras
 
 ![Diagram1](https://raw.githubusercontent.com/STJRush/toast/master/images/coolpic2.0.png)
 
-The Raspberry Pi from initial load and stress testing holds to capacity to run low level character optimisation on board the Pi without the need for additional cloud based assistance. The design can be be relatively relaxed.
+The Raspberry Pi from the initial load and stress testing holds to capacity to run low-level character optimization on board the Pi without the need for additional cloud-based assistance. The design can be relatively relaxed.
 
 # Testing (Evaluation)
 ![code](https://raw.githubusercontent.com/STJRush/toast/master/images/2020-11-19-092418_1280x1024_scrot.png)
@@ -37,11 +37,14 @@ Success!!! C.R.A.K.E.N successfully translated text from our appropriately named
 
 ![TestImage](https://raw.githubusercontent.com/STJRush/toast/master/images/explain.png)
 
+Pictured above is the aforementioned test article that we used to run our first processing using OCR and where we got our first set of data from the test. As previously mentioned the device is finding it difficult to identify numbers when grouped together. Although not concerning it may be a good idea to follow up to ensure that this issue does not become deep routed.
 
 # Background:
 ![flow](https://raw.githubusercontent.com/STJRush/toast/master/images/9E55AE7B-995B-467D-B13F-7C23CBA6F251.png)
 
 OCR is really simple and works on the same basis on AI with the same terminology and training of models. With PyTesseract you are calling a pre-made model to run processing however what you give it and what it outputs is all yours. The above chart demonstrates the process of how C.R.A.K.E.N goes from some text within an image, to the text within a said image within an editable text file. 
+
+# Summary, Takeaways, and Data - Sprint 1
 
 
 # Sprint 2: Accuracy Improvements and Bigger Challenges
