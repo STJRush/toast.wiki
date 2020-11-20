@@ -35,6 +35,7 @@ The Raspberry Pi from initial load and stress testing holds to capacity to run l
 
 Success!!! C.R.A.K.E.N successfully translated text from our appropriately named “pleasework.png” image to a text file locally. The objective of this task was simply to test our program and equipment and then push it to failure...which didn’t take a lot to accomplish. The program ran OCR on three lines of text and then a string of numbers, the text, grammar, and punctuality ran perfectly citing no issues however the string of numbers returned with some skewed results. C.R.A.K.E.N found it difficult to process numbers, this issue however should not be relevant as all we plan on processing is text. 
 
+![TestImage](https://raw.githubusercontent.com/STJRush/toast/master/images/explain.png)
 
 
 # Background:
