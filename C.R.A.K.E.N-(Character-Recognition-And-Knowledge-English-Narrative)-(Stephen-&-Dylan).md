@@ -25,9 +25,10 @@ The first objective for our first sprint was to create all dependencies needed t
 C.R.A.K.E.N needed to begin with an early proof of concept to show us that a Raspberry Pi meets the necessary requirements to perform OCR operations onboard a Pi. We initially set out by creating a virtual model setup to run character recognition from a local image on board. The need for this was critical as the final program would be pulling the image from the mounted cameras directory and running it in the OCR program. If this part didn't function correctly the OCR program wouldn't be able to locate an image to run and as a result, kill the program.
 
 # Design: 
-The Raspberry Pi is more than capable of running basic OCR on 
 
 ![Diagram1](https://raw.githubusercontent.com/STJRush/toast/master/images/coolpic2.0.png)
+
+The Raspberry Pi from initial load and stress testing holds to capacity to run low level character optimisation on board the Pi without the need for additional cloud based assistance. The design can be be relatively relaxed.
 
 # Testing (Evaluation)
 ![code](https://raw.githubusercontent.com/STJRush/toast/master/images/2020-11-19-092418_1280x1024_scrot.png)
