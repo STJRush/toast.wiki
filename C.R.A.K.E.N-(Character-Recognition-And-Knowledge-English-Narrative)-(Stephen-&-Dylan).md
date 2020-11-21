@@ -1,7 +1,10 @@
 # C.R.A.K.E.N (Character Recognition And Knowledge English Narrative) 
 C.R.A.K.E.N is an OCR (Optical Character Recognition) device to assist people with education, independent reading, and daily needs if they are suffering from Dyslexia or Dyspraxia. Through the use of OCR with 'PyTesseract', the program is able to parse text from a page using a camera and break it up into syllables for a user that may be troubled with reading to read a text from a page or web page much easier.
 
-![Logo](https://raw.githubusercontent.com/STJRush/toast/master/images/kraken.png)
+<p align="center">
+  <img src="https://github.com/STJRush/toast/blob/master/images/kraken.png" alt="drawing" width="100" />
+
+</p>
 
 # Key:
 Programming much like rocket science has way too many acronyms to count, like what's a COPV or MVac-1D anyway? So here's a short and helpful key:
