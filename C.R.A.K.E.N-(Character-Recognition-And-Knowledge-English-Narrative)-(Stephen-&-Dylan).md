@@ -69,6 +69,16 @@ The tets data gathered gave us a processing time and DPI resolution returned fro
 
 **Resolution DPI After** = 304 (Estimated by Tesseract)
 
+The code running to produce this data can and all of the above can be replicated by performing the following tasks in a Linux based environment, works for VM's and local devices running an up to date version of Pip;
+
+`$ sudo apt-get install tesseract-ocr -y`
+
+`$ tesseract --version`
+
+`$ pip install pytesseract`
+
+`$ tesseract imagespath.jpg text_result.txt`
+
 # Sprint 2: Accuracy Improvements and Bigger Challenges
 
 
