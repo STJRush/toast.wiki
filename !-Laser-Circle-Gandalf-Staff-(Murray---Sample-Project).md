@@ -155,3 +155,15 @@ Reflecting on the last design, I reckon the whole thing could be reduced in size
    
   I went back to something that is more like the original paint diagram.
 </p>
+
+## Develop
+
+I ended up going with the original because it looked cooler.
+
+<p align="center">
+
+  <br>
+  <img src="https://github.com/STJRush/toast/blob/master/images/laserFinal.PNG" alt="drawing" width="400" />
+   
+  I went back to something that is more like the original paint diagram.
+</p>
