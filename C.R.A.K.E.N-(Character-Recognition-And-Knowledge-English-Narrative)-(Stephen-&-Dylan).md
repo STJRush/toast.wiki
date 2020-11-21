@@ -55,7 +55,7 @@ Pictured above is the aforementioned test article that we used to run our first 
 
 OCR is really simple and works on the same basis on AI with the same terminology and training of models. With PyTesseract you are calling a pre-made model to run processing however what you give it and what it outputs is all yours. The above chart demonstrates the process of how C.R.A.K.E.N goes from some text within an image, to the text within a said image within an editable text file. 
 
-# Summary, Takeaways, Data, and Next Steps - Sprint 1
+# Summary, Takeaways, Data, Code, and Next Steps - Sprint 1
 ### Summary
 
 Sprint 1 ended in a success accomplishing all necessary tests needed to certify that the program has feasible values and can proceed further in development and testing. Sprint 1's primary target was to achieve a running basic OCR machine and get test data from this to advance our device. The test produced a .txt file with the translated sentences in under 1 second allowing us to draw from Sprint 1 as a success and to prepare for Sprint 2.
@@ -72,6 +72,8 @@ The tets data gathered gave us a processing time and DPI resolution returned fro
 
 **Resolution DPI After** = 304 (Estimated by Tesseract)
 
+### Code
+
 The code running to produce this data can and all of the above can be replicated by performing the following tasks in a Linux based environment, works for VM's and local devices running an up to date version of Pip;
 
 `$ sudo apt-get install tesseract-ocr -y`
@@ -80,7 +82,13 @@ The code running to produce this data can and all of the above can be replicated
 
 `$ pip install pytesseract`
 
+The above code provides you with the commands to download, install, and check your version of Tesseract. The below code when ran with a full image path and a legible text will read it, and perform optimization transferring its findings into a 'text_result.txt' file in your Pi's home folder.
+
 `$ tesseract imagespath.jpg text_result.txt`
+
+### Next Steps
+
+C.R.A.K.E.N is now ready to advance to Sprint 2 and take with it the progress developed from Sprint 1. In Sprint 2 we will focus primarily on increasing the accuracy of our current model and researching and developing ways in which to integrate our code into the full platform. In Sprint 2 C.R.A.K.E.N will be thrown much more difficult challenges such as trying to read handwritten notes of different caliber in legibility to analyze accuracy in handwriting. 
 
 # Sprint 2: Accuracy Improvements and Bigger Challenges
 
