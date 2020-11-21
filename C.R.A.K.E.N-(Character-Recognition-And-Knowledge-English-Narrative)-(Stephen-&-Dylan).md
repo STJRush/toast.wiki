@@ -97,10 +97,11 @@ C.R.A.K.E.N is now ready to advance to Sprint 2 and take with it the progress de
 
 # Sprint 2: Accuracy Improvements and Bigger Challenges
 
+# Objectives:
 
+The new set of objectives that we have planned for Sprint 2 are aimed to create a high-functioning testbed model for our program to run on. We aim to achieve a higher level of accuracy in processing and in order to achieve this we will need to give C.R.A.K.E.N more detail about the image that it is receiving such as its DPI, the language its processing, its original format. This data is easily found within the image file and can be brought over as a variable for processing. In this next stage, we also aim to test C.R.A.K.E.N in much more strenuous ways by giving it handwritten documents and obscured text. We want to be able to gauge C.R.A.K.E.N's breaking point and to what moment in processing it will cease to understand what it is given.
 
 # Discover:
-
 
 
 # Design: 
