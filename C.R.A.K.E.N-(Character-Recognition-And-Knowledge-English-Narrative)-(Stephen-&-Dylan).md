@@ -47,11 +47,11 @@ The Raspberry Pi from the initial load and stress testing holds to capacity to r
 Success!!! C.R.A.K.E.N successfully translated text from our appropriately named “pleasework.png” image to a text file locally. The objective of this task was simply to test our program and equipment and then push it to failure...which didn’t take a lot to accomplish. The program ran OCR on three lines of text and then a string of numbers, the text, grammar, and punctuality ran perfectly citing no issues however the string of numbers returned with some skewed results. C.R.A.K.E.N found it difficult to process numbers, this issue however should not be relevant as all we plan on processing is text. 
 
 <p align="center">
-  <img src="https://github.com/STJRush/toast/blob/master/images/explain.jpg" alt="drawing" width="100" />
+  <img src="https://github.com/STJRush/toast/blob/master/images/explain.png" alt="drawing" width="100" />
 
 </p>
 
-**Test Image**
+### Test Image
 
 Pictured above is the aforementioned test article that we used to run our first processing using OCR and where we got our first set of data from the test. As previously mentioned the device is finding it difficult to identify numbers when grouped together. Although not concerning it may be a good idea to follow up to ensure that this issue does not become deep routed.
 
