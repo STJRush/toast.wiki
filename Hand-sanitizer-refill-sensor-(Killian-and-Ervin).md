@@ -22,6 +22,9 @@ We went with an Agile development methodology for making this project. This was 
 ### Develop: Prototype
 ![](https://i.imgur.com/rheUoSK.jpg) 
 
+### Testing (Evaluation)
+We did a functional test and it worked perfect we are happy with our first test prototype but in our main prototype we would like to add some liquid like water and make the sensor tells us how full the bottle is and if it needs a refill.
+
 
 
 
