@@ -41,3 +41,17 @@ We executed a functional test on our project and succeeded, the ultrasonic senso
 
 ![](https://github.com/STJRush/toast/blob/master/images/IMG_3564.JPG)
 
+## Potential Problems
+- People standing in the doorway, causing an up count that is not accurate
+- Class ending earlier than usual, disrupting the date/time reset we plan to implement for the start of each class
+- Groups of people walking in at the same time will harm the accuracy of the system
+- There is a margin for error quite large with the sensors due to them being on the floor, we plan to mount the sensors higher in the future
+- The door might get in the way/knock something over when closed, a mounting bracket should solve this
+
+## Sprint/Cycle 3: Condensing project in size
+### Discover
+To allow the system to fit nicely into the doorway of the computer room we must ensure that it is smaller in size and more compact, we will create a more permanent set-up which should achieve this compactness
+
+### Design
+For now we will use rovers as mounting mechanisms for the ultrasonic sensors. At the moment these are not screwed in so we will do that now. We will mount our breadboard to a more permanent platform to keep all the jumper cables connected securely
+
