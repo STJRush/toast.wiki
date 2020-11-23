@@ -1,9 +1,24 @@
+## Agile Method:
+For our project we have decided to use the Agile method as we believe this suits our project better than the waterfall method. 
+* As we are classed as a small team (2), we feel that this method will work best with our group to ensure we get as much done as possible.
+* As we are working with technology we must be ready to change any part of our project at a short moments notice, with this method we are able to ensure that we can be fast and efficient.
+
 # Our Idea: 
 This project is going to help us enable our abilities to fight COVID-19. With mass sanitization we feel that we can automate the process with the help of a robot arm! This project aims to automate table cleaning in classrooms.
+
+## How we intend to do this:
+We will do this with the help of modern technology, a raspberry pi and a robotic arm that has been 3D printed, and with good old trial and error we will get it to how we want the project to work.
+
+## Discover:
+To begin our project we came up with our idea of a robot arm that sanitizes tables through a raspberry pi using automation code. We set out to gather as much information as possible that could possibly help us on our journey through our project. We looked for anything that was created before like our idea and possible guides and code that would help us in the future. Once we gathered all this information and research we began to transition into the Design phase.
+
+## Design:
+As we began to start the Design Phase, we made sure that we had a clear idea of what we wanted our project to do and how we would get it to do what we wanted. To do this we decided to create a rough sketch of what our project will look like when completed but for now this was a rough guide to help us with what we envisioned.
+
+![](https://raw.githubusercontent.com/STJRush/toast/master/images/Amrs.png)
 
 ## Agile Method:
 For our project we have decided to use the Agile method as we believe this suits our project better than the waterfall method. 
 * As we are classed as a small team (2), we feel that this method will work best with our group to ensure we get as much done as possible.
 * As we are working with technology we must be ready to change any part of our project at a short moments notice, with this method we are able to ensure that we can be fast and efficient.
 
-![](https://raw.githubusercontent.com/STJRush/toast/master/images/Amrs.png)
