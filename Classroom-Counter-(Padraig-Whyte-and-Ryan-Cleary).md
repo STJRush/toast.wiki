@@ -38,4 +38,5 @@ During the testing of our project we struggled temporarily to get sensor 2 to di
 
 ## Functional Test
 We executed a functional test on our project and succeeded, the ultrasonic sensor reads accurately when someone enters/exits the door of the computer room. We had trouble adjusting the distances for each sensor at first but fine-tuned it to a point of reasonable accuracy, 
+![](https://github.com/STJRush/toast/blob/master/images/IMG_3564.JPG)
 
