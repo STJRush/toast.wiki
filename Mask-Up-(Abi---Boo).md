@@ -15,3 +15,5 @@ We began our project by researching different methods for lighting up our mask. 
 ### Design
 We created a sample drawing of what we hope our final design will become.
 ![](https://raw.githubusercontent.com/STJRush/toast/master/images/GettyImages-1224326069-645x645.jpg)
+
+### Develop
