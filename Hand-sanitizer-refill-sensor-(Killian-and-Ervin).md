@@ -13,7 +13,11 @@ We went with an Agile development methodology for making this project. This was 
 
 1. Agile works well for small groups. We are a group of 2.
 
-2.
+2. Having some working product working early is important to me so agile is perfect for that.
+
+3.With Agile, testing happens regularly through the whole process. This also makes it more likely that the project will finish on time, and on budget.
+
+## Sprint/Cycle 1: Plastic Bottle version.  
 
 
 
