@@ -17,7 +17,10 @@ We went with an Agile development methodology for making this project. This was 
 
 3.With Agile, testing happens regularly through the whole process. This also makes it more likely that the project will finish on time, and on budget.
 
-## Sprint/Cycle 1: Plastic Bottle version.  
+## Sprint/Cycle 1: Plastic Bottle version. 
+
+### Develop: Prototype
+![](https://i.imgur.com/rheUoSK.jpg) 
 
 
 
