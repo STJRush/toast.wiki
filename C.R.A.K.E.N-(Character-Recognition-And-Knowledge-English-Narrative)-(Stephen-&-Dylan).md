@@ -38,7 +38,7 @@ C.R.A.K.E.N needed to begin with an early proof of concept to show us that a Ras
 # Design: 
 
 
-The Raspberry Pi from the initial load and stress testing holds the capacity to run low-level character optimization on board the Pi without the need for additional cloud-based assistance. The initial design falls on the flexibility of the Pi hardware and what designated ports we need to gain access to. The I/O we will be using will consist of status LED's and possibly an indication speaker or buzzer. Access to the GPIO, DSI, and USB 3 ports are required to maintain the functionality of C.R.A.K.E.N. The design is free of any bulk loads or ugly looking extras needed to maintain its functionality as most dependencies are software based.
+The Raspberry Pi from the initial load and stress testing holds the capacity to run low-level character optimization on board the Pi without the need for additional cloud-based assistance. The initial design falls on the flexibility of the Pi hardware and what designated ports we need to gain access to. The I/O we will be using will consist of status LED's and possibly an indication speaker or buzzer. Access to the GPIO, DSI, and USB 3 ports are required to maintain the functionality of C.R.A.K.E.N. The design is free of any bulk loads or ugly looking extras needed to maintain its functionality as most dependencies are software-based. A Raspberry Pi and a camera, it's that simple.
 
 ![Diagram1](https://raw.githubusercontent.com/STJRush/toast/master/images/crkndg.png)
 
