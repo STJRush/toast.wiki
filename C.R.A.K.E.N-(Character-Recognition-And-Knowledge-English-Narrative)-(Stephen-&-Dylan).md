@@ -123,3 +123,11 @@ The new more thorough tests were designed with accuracy in mind, (Yes finally en
 ![Handwritten](https://raw.githubusercontent.com/STJRush/toast/master/images/handwritten.png)
 
 ![HandActual](https://raw.githubusercontent.com/STJRush/toast/master/images/handwrittenactual.png)
+
+# Sprint 3: Syllables and Sleepless Nights
+
+# Discover:
+
+# Design:
+
+# Testing:
