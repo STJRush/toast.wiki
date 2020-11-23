@@ -126,7 +126,7 @@ The new more thorough tests were designed with accuracy in mind, (Yes finally en
 
 ### Long Reference Paragraph Test
 
-![LongPara](https://raw.githubusercontent.com/STJRush/toast/master/images/lakestuff.png)
+![LongPara](https://raw.githubusercontent.com/STJRush/toast/master/images/lakestuff.jpg)
 
 # Sprint 3: Syllable Implementation 
 
