@@ -53,5 +53,10 @@ We executed a functional test on our project and succeeded, the ultrasonic senso
 To allow the system to fit nicely into the doorway of the computer room we must ensure that it is smaller in size and more compact, we will create a more permanent set-up which should achieve this compactness
 
 ### Design
-For now we will use rovers as mounting mechanisms for the ultrasonic sensors. At the moment these are not screwed in so we will do that now. We will mount our breadboard to a more permanent platform to keep all the jumper cables connected securely
+For now we will use rovers as mounting mechanisms for the ultrasonic sensors. At the moment these are not screwed in so we will do that now. We will mount our breadboard to a more permanent platform to keep all the jumper cables connected securely. This will improve the overall function of the system also as it will decrease our margin for error
+
+###Develop
+
+###Test
+
 
