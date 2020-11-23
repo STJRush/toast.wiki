@@ -12,9 +12,6 @@ We began our project by researching different methods for lighting up our mask. 
 ![](https://github.com/STJRush/toast/blob/master/images/Waterproof-Snowboard-Ski-LED-Costume1.gif?raw=true)
 ![](https://github.com/STJRush/toast/blob/master/images/rainbow2.gif?raw=true)
 
-
-
-
-### Discover
 ### Design
+We created a sample drawing of what we hope our final design will become.
 ![](https://raw.githubusercontent.com/STJRush/toast/master/images/GettyImages-1224326069-645x645.jpg)
