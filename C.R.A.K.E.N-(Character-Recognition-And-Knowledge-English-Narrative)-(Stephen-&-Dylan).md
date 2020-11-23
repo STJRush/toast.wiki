@@ -128,6 +128,8 @@ The new more thorough tests were designed with accuracy in mind, (Yes finally en
 
 ![LongPara](https://raw.githubusercontent.com/STJRush/toast/master/images/lakestuff.jpg)
 
+![lioif](https://raw.githubusercontent.com/STJRush/toast/master/images/poem1.0.png)
+
 # Sprint 3: Syllable Implementation 
 
 # Discover:
