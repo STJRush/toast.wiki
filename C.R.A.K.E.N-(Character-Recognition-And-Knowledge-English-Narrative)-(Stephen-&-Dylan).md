@@ -112,3 +112,8 @@ In Sprint 1 we discovered that although functional the program ran into numerous
 The new more thorough tests were designed with accuracy in mind, (Yes finally enough waffling on, time for data). The first test checked a paragraph against C.R.A.K.E.N and compared the accuracy of a full text against our original test text in Sprint 1. The reason for this test is to simulate a paragraph in a book and how accurate the results translated into the .txt file would be. This test was obviously critical as it would demonstrate C.R.A.K.E.N's accuracy when reading pages of a book. The second test was the testing of handwriting and how C.R.A.K.E.N would respond to handwritten text. This test was exciting to see as its success would provide proof of concept that we can translate handwritten text into a digital format to turn this text into syllables. This test would allow us to provide another medium in which the software is able to assist the user in handwritten texts as well as printed text on paper.
 
 # Testing (Evaluation)
+### Summary
+
+### Paragraph Test
+
+### HandWritten Test
