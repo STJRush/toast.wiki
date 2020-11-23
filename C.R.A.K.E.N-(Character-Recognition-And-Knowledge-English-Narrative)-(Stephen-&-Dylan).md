@@ -116,4 +116,6 @@ The new more thorough tests were designed with accuracy in mind, (Yes finally en
 
 ### Paragraph Test
 
+![Paragraph](https://raw.githubusercontent.com/STJRush/toast/master/images/testocr.png)
+
 ### HandWritten Test
