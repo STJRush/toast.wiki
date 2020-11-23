@@ -37,6 +37,7 @@ Setting up. the Ultrasonic sensors took a little bit to do but once done they we
 During the testing of our project we struggled temporarily to get sensor 2 to display its reading as well as reading both sensors simultaneously however we realised this was an issue within the code and resolved it, from there we just tried to get the student counter to count accurately.
 
 ## Functional Test
-We executed a functional test on our project and succeeded, the ultrasonic sensor reads accurately when someone enters/exits the door of the computer room. We had trouble adjusting the distances for each sensor at first but fine-tuned it to a point of reasonable accuracy, 
+We executed a functional test on our project and succeeded, the ultrasonic sensor reads accurately when someone enters/exits the door of the computer room. We had trouble adjusting the distances for each sensor at first but fine-tuned it to a point of reasonable accuracy, we're very happy with this result and will move forward to create a more refined version
+
 ![](https://github.com/STJRush/toast/blob/master/images/IMG_3564.JPG)
 
