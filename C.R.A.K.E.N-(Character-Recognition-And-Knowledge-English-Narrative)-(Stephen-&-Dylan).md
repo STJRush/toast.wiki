@@ -124,7 +124,7 @@ The new more thorough tests were designed with accuracy in mind, (Yes finally en
 
 ![HandActual](https://raw.githubusercontent.com/STJRush/toast/master/images/handwrittenactual.png)
 
-# Sprint 3: Syllables and Sleepless Nights
+# Sprint 3: Syllable Implementation 
 
 # Discover:
 
