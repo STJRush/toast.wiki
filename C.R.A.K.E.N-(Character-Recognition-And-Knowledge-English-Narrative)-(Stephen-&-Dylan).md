@@ -124,6 +124,10 @@ The new more thorough tests were designed with accuracy in mind, (Yes finally en
 
 ![HandActual](https://raw.githubusercontent.com/STJRush/toast/master/images/handwrittenactual.png)
 
+### Long Reference Paragraph Test
+
+![LongPara](https://raw.githubusercontent.com/STJRush/toast/master/images/lakestuff.png)
+
 # Sprint 3: Syllable Implementation 
 
 # Discover:
