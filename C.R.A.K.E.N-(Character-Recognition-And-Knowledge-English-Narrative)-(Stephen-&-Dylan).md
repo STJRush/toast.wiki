@@ -127,9 +127,11 @@ The new more thorough tests were designed with accuracy in mind, (Yes finally en
 ### Long Reference Paragraph Test
 
 **Poem Reference**
+
 ![LongPara](https://raw.githubusercontent.com/STJRush/toast/master/images/lakestuff.jpg)
 
 **Poem Translated By C.R.A.K.E.N**
+
 ![lioif](https://raw.githubusercontent.com/STJRush/toast/master/images/poem1.0.png)
 
 # Sprint 3: Syllable Installation and Preliminary Test 
