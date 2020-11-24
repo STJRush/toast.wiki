@@ -130,9 +130,11 @@ The new more thorough tests were designed with accuracy in mind, (Yes finally en
 
 ![lioif](https://raw.githubusercontent.com/STJRush/toast/master/images/poem1.0.png)
 
-# Sprint 3: Syllable Implementation 
+# Sprint 3: Syllable Installation and Preliminary Test 
 
 # Discover:
+
+The primary focus of Sprint 3 is to create and implement our syllable segmentation program into a text file test
 
 # Design:
 
