@@ -75,12 +75,13 @@ The most important takeaways being that the OCR program runs at a fixed resoluti
 
 ### Data
 
-The tets data gathered gave us a processing time and DPI resolution returned from the test:
+The tests data gathered gave us a processing time and DPI resolution returned from the test:
 
 **Time** = 0.42 Seconds
 
 **Resolution DPI After** = 304 (Estimated by Tesseract)
 
+The test shows us the biggest factor of the DPI in the amount of white space being detected per inch compared to text ratio. The DPI is calculated by many dots can be placed within 1 inch of line space. Over 300 DPI gives us a good representation that C.R.A.K.E.N is performing healthily and isn’t hindered in any way in regards to processing layers.
 ### Code
 
 The code running to produce this data can and all of the above can be replicated by performing the following tasks in a Linux based environment, works for VM's and local devices running an up to date version of Pip;
