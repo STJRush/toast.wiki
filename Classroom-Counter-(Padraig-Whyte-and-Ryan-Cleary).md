@@ -56,7 +56,10 @@ To allow the system to fit nicely into the doorway of the computer room we must 
 For now we will use rovers as mounting mechanisms for the ultrasonic sensors. At the moment these are not screwed in so we will do that now. We will mount our breadboard to a more permanent platform to keep all the jumper cables connected securely. This will improve the overall function of the system also as it will decrease our margin for error
 
 ### Develop
-W
+We started with trying to connect the microbit to use as a display. We started by trying to figure out a way to connect it through the GPIO of our raspberry pi however this proved to be quite difficult and so we then tried connecting using bluetooth, there was alot of devices discoverd by the Raspberry Pi and we struggled to find which was the right one
+
+![](https://github.com/STJRush/toast/blob/master/images/IMG_3564.JPG)
+
 
 ### Test
 
