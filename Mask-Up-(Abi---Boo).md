@@ -18,4 +18,4 @@ While brainstorming we went through several iterations of what our mask would lo
 ![](https://raw.githubusercontent.com/STJRush/toast/master/images/GettyImages-1224326069-645x645.jpg)
 ### Develop
 We started experimenting with a microbit and a Kitronik Halo because they were the perfect size to fit on a mask as well as fairly easy to set up making them perfect for a prototype and proof of concept.
-![](https://mail.google.com/mail/u/0?ui=2&ik=0050ffa6ab&attid=0.1&permmsgid=msg-f:1684415481456513664&th=17603ef4ba625280&view=fimg&sz=s0-l75-ft&attbid=ANGjdJ8rhI2TkbmEJRC74WIfkoOWGH448igx_wlT8YXJ_2Kh4BSA1rimbUc_ktY82ciVYlgr7G7-oP2Z-5wrLNCsHgeyqoweI5zs1a1VLxleZuZ7tX1mgm4waN6F1ec&disp=emb&realattid=17603eecdc276f9eb2c1)
+![](https://github.com/STJRush/toast/blob/master/images/IMG_1875.jpg?raw=true)
