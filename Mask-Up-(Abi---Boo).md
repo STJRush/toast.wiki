@@ -6,6 +6,8 @@ We went with the agile development methodology, which is the best for us because
 3. Being agile will also allow us to keep up with the ever evolving fashion industry.
 
 ## Sprint/Cycle 1
+### Define
+Due to COVID-19 masks and other facial coverings have become quite common place at any gathering of people, because of this it can sometimes be very difficult to understand how someone is feeling and can inhibit our communication especially for those who are neuro-divergent. We wanted to create something to combat this and also bring some much needed light into our lives at this dark time.
 ### Discover (Investigation/Planning)
 We began our project by researching different methods for lighting up our mask. As well as look into the growing industry of light up fashion.
 
