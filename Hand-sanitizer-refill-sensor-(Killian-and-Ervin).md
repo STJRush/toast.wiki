@@ -23,7 +23,17 @@ We went with an Agile development methodology for making this project. This was 
 ![](https://i.imgur.com/rheUoSK.jpg) 
 
 ### Testing (Evaluation)
-We did a functional test and it worked perfect we are happy with our first test prototype but in our main prototype we would like to add some liquid like water and make the sensor tells us how full the bottle is and if it needs a refill.
+We did a functional test and it worked perfect we are happy with our first test prototype but in our main prototype we would like to add some liquid like water and make the sensor tells us how full the bottle is and if it needs a refill. In our main project we would also like to iclude a light which lights up red when the container is empty.
+
+### Potential problems:
+
+1.Ultrasonic sensor is not 100% secure as its only attached by sellotape. This can be a huge problem if the device is detached and falls into water.
+
+2. Sometimes our code give us an error and we have to rearrange all the wires differently and then it works.
+
+3.The container is not stable as its placed on the breadboard and attached with sellotape.
+
+4.The main problem of this prototype is the stability and messiness of the project. 
 
 
 
