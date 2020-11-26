@@ -29,7 +29,7 @@ We did a functional test and it worked perfect we are happy with our first test 
 
 1.Ultrasonic sensor is not 100% secure as its only attached by sellotape. This can be a huge problem if the device is detached and falls into water.
 
-2. Sometimes our code give us an error and we have to rearrange all the wires differently and then it works.
+2.Sometimes our code give us an error and we have to rearrange all the wires differently and then it works.
 
 3.The container is not stable as its placed on the breadboard and attached with sellotape.
 
