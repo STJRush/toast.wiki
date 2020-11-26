@@ -55,9 +55,9 @@ To allow the system to fit nicely into the doorway of the computer room we must 
 ### Design
 For now we will use rovers as mounting mechanisms for the ultrasonic sensors. At the moment these are not screwed in so we will do that now. We will mount our breadboard to a more permanent platform to keep all the jumper cables connected securely. This will improve the overall function of the system also as it will decrease our margin for error
 
-###Develop
+### Develop
 W
 
-###Test
+### Test
 
 
