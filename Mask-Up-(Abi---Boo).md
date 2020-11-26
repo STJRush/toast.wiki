@@ -10,9 +10,9 @@ We went with the agile development methodology, which is the best for us because
 Due to COVID-19 masks and other facial coverings have become quite common place at any gathering of people, because of this it can sometimes be very difficult to understand how someone is feeling and can inhibit our communication especially for those who are neuro-divergent. We wanted to create something to combat this and also bring some much needed light into our lives at this dark time.
 ### Discover (Investigation/Planning)
 We had the idea to use LEDs for this because they are easy to customize therefore a lot easier to tailor to our users preferences.We began our project by researching different methods for lighting up our mask. As well as look into the growing industry of light up fashion.
+
 ![](https://github.com/STJRush/toast/blob/master/images/Waterproof-Snowboard-Ski-LED-Costume1.gif?raw=true)
 ![](https://github.com/STJRush/toast/blob/master/images/rainbow2.gif?raw=true)
-
 ### Design
 We created a sample drawing of what we hope our final design will become.
 ![](https://raw.githubusercontent.com/STJRush/toast/master/images/GettyImages-1224326069-645x645.jpg)
