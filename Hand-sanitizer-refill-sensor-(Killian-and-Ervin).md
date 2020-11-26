@@ -19,6 +19,9 @@ We went with an Agile development methodology for making this project. This was 
 
 ## Sprint/Cycle 1: Plastic Bottle version. 
 
+## Discover 
+Currently we do not have a hand sanitizer dispenser. So we had to improvise and borrow a spare plastic box from Mr. Murray. We will use the breadboard as a stand for now because we don't want the breadboard and wires hanging everywhere.
+
 ### Develop: Prototype
 ![](https://i.imgur.com/rheUoSK.jpg) 
 
