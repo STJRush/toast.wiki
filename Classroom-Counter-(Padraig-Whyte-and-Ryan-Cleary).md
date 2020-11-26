@@ -50,12 +50,13 @@ We executed a functional test on our project and succeeded, the ultrasonic senso
 
 ## Sprint/Cycle 3: Condensing project in size
 ### Discover
-To allow the system to fit nicely into the doorway of the computer room we must ensure that it is smaller in size and more compact, we will create a more permanent set-up which should achieve this compactness
+To allow the system to fit nicely into the doorway of the computer room we must ensure that it is smaller in size and more compact, we will create a more permanent set-up which should achieve this compactness. We would also like to add a microbit so there is a more visual way to read how many students are in the classroom
 
 ### Design
 For now we will use rovers as mounting mechanisms for the ultrasonic sensors. At the moment these are not screwed in so we will do that now. We will mount our breadboard to a more permanent platform to keep all the jumper cables connected securely. This will improve the overall function of the system also as it will decrease our margin for error
 
 ###Develop
+W
 
 ###Test
 
