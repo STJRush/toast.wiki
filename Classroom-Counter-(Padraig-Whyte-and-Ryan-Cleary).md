@@ -58,7 +58,7 @@ For now we will use rovers as mounting mechanisms for the ultrasonic sensors. At
 ### Develop
 We started with trying to connect the microbit to use as a display. We started by trying to figure out a way to connect it through the GPIO of our raspberry pi however this proved to be quite difficult and so we then tried connecting using bluetooth, there was alot of devices discoverd by the Raspberry Pi and we struggled to find which was the right one
 
-![](https://github.com/STJRush/toast/blob/master/images/IMG_3564.JPG)
+![](https://github.com/STJRush/toast/blob/master/images/IMG_3574.JPG)
 
 
 ### Test
