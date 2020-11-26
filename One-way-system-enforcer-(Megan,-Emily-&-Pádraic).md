@@ -10,3 +10,12 @@ We set up the wiring for the project and wrote out seperate codes for the ultras
 We ended up with a working ultrasonic sensor and a working buzzer. At first they did not work together but by creating the input zap1 and zap2 they now work in pefect harmony.(Add photo of set up)
 ## Testing 
 Both the ultrasonic sensor and the buzzer are both up and running and now work together. The ultrasonic sensor however tends to throw up random numbers sometimes too despite working well most of the time.
+#Sprint/Cycle 2
+## Discover
+We discovered fomr the last sprint that the ultra sonic sensor sometimes gives large random number so we reseached how to fix this problem (by asking Mr. Murray
+## Design 
+We decided to use statistics to fix the problem. We set up the sensor so that it took multiple readings instead of just one we tried using the mode but it so,etimes caused errors as sometimes there wasnt a mode amongst the numbers so we decided to use the median instead.
+## Develop
+We now have a working ultrasonic sensor that no longer gives random number and the statistics seem to have fixed the problem. The buzzer is also still working in harmony with the ultra sonic sensor.
+## Testing 
+Everything is working well. We had a function test in the hallway to see if it would work in this setting. It worked well. Currently the buzzer only turns on for a second so it must be changed to longer while it is actually enforcing the one way system. We also plan to add lights to the enforcer that will turn on at the same time as the buzzer.
