@@ -47,6 +47,8 @@ We are going to get a Hand sanitizer dispenser. We will remove the the top and a
 
 For now we will keep the breadboard seen so that we can see the light. Although it will be messy we currently we don't have a fix for having the LED be seen and the breadboard hidden. We will have some plastic floating on the hand sanitizer so that the sensor can hit the plastic and tell us the depth. We will know the depth of the dispenser and then make so that that when the sensor measures the depth of the empty dispenser the light will light up red.
 
+![](https://i.imgur.com/lrQv9vU.png)
+
 
 
 
