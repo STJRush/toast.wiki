@@ -19,3 +19,9 @@ As we began to start the Design Phase, we made sure that we had a clear idea of 
 
 ![](https://raw.githubusercontent.com/STJRush/toast/master/images/Amrs.png)
 
+## Develop:
+As we start to actually build our project we made sure that we had everything prepared so that it would go as smoothly as possible, first we obtained a robotic arm and a raspberry pi, these would be the backbone of our project. After successfully connecting our arm and getting some basic code we began to troubleshoot. We used any and everything that we found in the Discovery phase that could help our code. Our code so far is as seen below:
+
+![https://raw.githubusercontent.com/STJRush/toast/master/images/unnamed.jpg](https://raw.githubusercontent.com/STJRush/toast/master/images/unnamed.jpg)
+
+With this code, the arm will move in a endless loop that has a range of motions to ensure that as much area is cleaned as possible. This could be enhanced with some sort of randomization. 
