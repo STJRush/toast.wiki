@@ -38,6 +38,15 @@ We did a functional test and it worked perfect we are happy with our first test 
 
 4.The main problem of this prototype is the stability and messiness of the project. 
 
+## Sprint/cycle 2: Hand sanitizer dispenser
+
+### Discover
+We are going to get a Hand sanitizer dispenser. We will remove the the top and and attach the ultrasonic sensor to the roof of the dispenser. The breadboard will attach to the side of the dispenser and will be hidden from view and so will the wires so it doesn't look messy. The only problem will be the light on the bread board which needs to be in clear view so that it can be seen lighting up red when it's empty.
+
+### Design
+
+For now we will keep the breadboard seen so that we can see the light. Although it will be messy we currently we don't have a fix for having the LED be seen and the breadboard hidden. We will have some plastic floating on the hand sanitizer so that the sensor can hit the plastic and tell us the depth. We will know the depth of the dispenser and then make so that that when the sensor measures the depth of the empty dispenser the light will light up red.
+
 
 
 
