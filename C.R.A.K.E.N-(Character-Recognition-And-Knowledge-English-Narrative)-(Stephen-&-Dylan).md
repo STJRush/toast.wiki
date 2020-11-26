@@ -1,3 +1,4 @@
+### Get 24/7 Support On Gitter
 [![Gitter](https://badges.gitter.im/C-R-A-K-E-N/C.R.A.K.E.N-Support.svg)](https://gitter.im/C-R-A-K-E-N/C.R.A.K.E.N-Support?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 
 # C.R.A.K.E.N (Character Recognition And Knowledge English Narrative) 
