@@ -62,5 +62,6 @@ We started with trying to connect the microbit to use as a display. We started b
 
 
 ### Test
+We'll be doing our test soon, just need to get the microbit working as a display first
 
 
