@@ -24,4 +24,4 @@ As we start to actually build our project we made sure that we had everything pr
 
 ![https://raw.githubusercontent.com/STJRush/toast/master/images/unnamed.jpg](https://raw.githubusercontent.com/STJRush/toast/master/images/unnamed.jpg)
 
-With this code, the arm will move in a endless loop that has a range of motions to ensure that as much area is cleaned as possible. This could be enhanced with some sort of randomization. 
+With this code, the arm will move in a endless loop that has a range of motions to ensure that as much area is cleaned as possible. This could be enhanced with some sort of randomization system to ensure that we clean majority of the reach of the arm and not just the same area each time.
