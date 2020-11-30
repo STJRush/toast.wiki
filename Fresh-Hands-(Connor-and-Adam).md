@@ -27,3 +27,17 @@ WE made our first proto type using an ultrasonic sensor and an light sensor and 
 
 _TESTING_(evaluation)
 
+our method of agile development has left us with little to write about
+
+we are very close to a prototype 
+
+the ultrasonic sensor, light sensor and buzzer have been wired
+
+We are currently learning the code for the ultrasonic sensor then we can begin testing 
+
+testing will consist of measuring how far the ultrasonic sensor can detect objects
+having someone walk through the door and use hand sanitizer and someone walk through without using it
+multiple people walking through the door simultaneously 
+
+we will then be able to make any adjustments needed and begin testing again
+
