@@ -9,9 +9,11 @@ We are going to do agile
 
 # Discover
 
-We discovered a huge bottleneck in our project which didn't allow us to move forward with the coding or development of the project. We tried many different methods of connecting the raspberry pi to the infrared sensor but none of them worked we eventually found out that it was the code that wasn't working, so we changed the code and the way the cables were set up to go with the code and it worked perfectly
+We discovered a huge bottleneck in our project which didn't allow us to move forward with the coding or development of the project. We tried many different methods of connecting the raspberry pi to the infrared sensor, but none of them worked we eventually found out that it was the code that wasn't working, so we changed the code and the way the cables were set up to go with the code and it worked perfectly. This bottleneck took up most of our time over the past few weeks. 
 
 ## Design
+
+The design for the project will be something simple and small easy to make so we don't waste to much time doing it, we are going to make it out of cardboard to start off with.
 
 ### Develope
 
