@@ -5,9 +5,11 @@ We are going to do agile
 3. It is more flexible when designing allowing us to change when we need to 
 
 
- Our project is a vending machine that requires no touch for safety reasons. It is accessed through a sensor that you swipe, 
+ Our project is a vending machine that requires no touch for safety reasons. It is accessed through a sensor that you swipe with a card which is given to you by the developers.
 
 # Discover
+
+We discovered a huge bottleneck in our project which didn't allow us to move forward with the coding or development of the project. We tried many different methods of connecting the raspberry pi to the infrared sensor but none of them worked we eventually found out that it was the code that wasn't working, so we changed the code and the way the cables were set up to go with the code and it worked perfectly
 
 ## Design
 
