@@ -31,3 +31,5 @@ With this code, the arm will move in a endless loop that has a range of motions 
 * After we fixed the first issue we then encountered a second problem which prevented the claw from working correctly and messed up the other servos, to solve this we fully removed the claw and then everything worked perfectly.
 * But soon after our robotic arm developed a serious illness. It could not stop twitching and at first we thought that it was a lack of power being provided from the batteries but it turned out to be our own fault as we forgot add a sleep function after the second motion.
 * We then encountered a fourth problem which was the result of our own relentless and passionate testing abilities, which led to the premature death of several batteries.
+
+## Evaluation:
