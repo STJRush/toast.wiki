@@ -13,10 +13,11 @@ We ended up with a working ultrasonic sensor and a working buzzer. At first they
 Both the ultrasonic sensor and the buzzer are both up and running and now work together. The ultrasonic sensor however tends to throw up random numbers sometimes too despite working well most of the time.
 # Sprint/Cycle 2
 ## Discover
-We discovered from the last sprint that the ultra sonic sensor sometimes gives large random number so we reseached how to fix this problem (by asking Mr. Murray
+We discovered from the last sprint that the ultra sonic sensor sometimes gives large random number so we researched how to fix this problem (by asking Mr. Murray
 ## Design 
 We decided to use statistics to fix the problem. We set up the sensor so that it took multiple readings instead of just one we tried using the mode but it sometimes caused errors as sometimes there wasn't a mode amongst the numbers so we decided to use the median instead.
 ## Develop
 We now have a working ultrasonic sensor that no longer gives random number and the statistics seem to have fixed the problem. The buzzer is also still working in harmony with the ultra sonic sensor.
+![](https://raw.githubusercontent.com/STJRush/toast/master/images/IMG_2339.JPG)
 ## Testing 
 Everything is working well. We had a function test in the hallway to see if it would work in this setting. It worked well. Currently the buzzer only turns on for a second so it must be changed to longer while it is actually enforcing the one way system. We also plan to add lights to the enforcer that will turn on at the same time as the buzzer.
