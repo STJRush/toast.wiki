@@ -7,7 +7,7 @@ We are going to do agile
 
  Our project is a vending machine that requires no touch for safety reasons. It is accessed through a sensor that you swipe with a card which is given to you by the developers.
 
-#Sprint 1
+# Sprint 1
 
 ## Discover
 
