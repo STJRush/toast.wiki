@@ -25,3 +25,8 @@ As we start to actually build our project we made sure that we had everything pr
 ![https://raw.githubusercontent.com/STJRush/toast/master/images/unnamed.jpg](https://raw.githubusercontent.com/STJRush/toast/master/images/unnamed.jpg)
 
 With this code, the arm will move in a endless loop that has a range of motions to ensure that as much area is cleaned as possible. This could be enhanced with some sort of randomization system to ensure that we clean majority of the reach of the arm and not just the same area each time.
+
+## Problems encountered in the development:
+* At first, after first hooking up the robotic arm we encountered problems with the packages in thonny which prevented the servos from working.
+* After we fixed the first issue we then encountered a second problem which prevented the claw from working correctly and messed up the other servos, to solve this we fully removed the claw and then everything worked perfectly.
+* But soon after our robotic arm developed a serious illness. It could not stop twitching and at first we thought that it was a lack of power being provided from the batteries but it turned out to be our own fault as we forgot add a sleep function after the second motion.
