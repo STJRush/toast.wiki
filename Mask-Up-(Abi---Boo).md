@@ -5,7 +5,7 @@ We went with the agile development methodology, which is the best for us because
 2. We are a small team of two which is the ideal circumstance for the agile development methodology.
 3. Being agile will also allow us to keep up with the ever evolving fashion industry.
 ![alt text][logo]
-[logo]: https://github.com/STJRush/toast/blob/master/images/Artboard-1@2x.png?raw=true
+[logo]: https://raw.githubusercontent.com/STJRush/toast/master/images/Artboard-1%402x.png
 
 ## Sprint/Cycle 1
 ### Define
