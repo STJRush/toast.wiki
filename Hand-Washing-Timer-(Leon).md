@@ -28,4 +28,16 @@ While of course this version of my project is more simplified and requires less 
 
 In regards to wiring the hardware, usually one person in the group would do this and the other would start researching and writing the software, however since I did not have a partner, I had to make sure that my hardware was fully functioning before beginning the software. 
 
-I used 4 components and breadboard to accomplish my code. The four components were 2 LED’s, a buzzer and, ultrasonic sensor and a **LOT** of male-male wires.
+I used 4 components and breadboard to accomplish my code. The four components were 2 LED’s, a buzzer and, ultrasonic sensor and a **LOT** of male-male wires. Wiring the LED's and buzzer did not prove to be very difficult, however I struggled to find a version online that had a good ultrasonic sensor wiring setup, so the wiring process took longer than expected, however I found a very simplified version that worked perfectly well for hardware and now I have all of my hardware working fully.
+
+## Testing the hardware
+
+Having my hardware wired correctly is all well and good, however I needed to create a code which tested each individual component, so I created the code below.
+
+''insert code here''
+
+Essentially, the purpose of this code was to create a loop and within the loop was an input statement which allowed to to type in either 'r'. 'g', 'b', or 'u'. each of which triggered the different components on command. Once this code was completed, I concluded that my hardware was all fully functioning and it was time to move on to the programming section of my project.
+
+## The software
+
+Although I was happy to know that both my individual components were both coded and wired correctly, the most important and subsequently most difficult part of my project was making the individual components work with each other.
