@@ -8,10 +8,12 @@ We are going to do agile
  Our project is a vending machine that requires no touch for safety reasons. It is accessed through a sensor that you swipe with a card which is given to you by the developers.
 
 # Sprint 1
+We had a few difficulties with this first sprint
+
 
 ## Discover
 
-We discovered that our project will take a bit longer to make as we ran into a problem but now that it's fixed we are moving on fast it was a huge bottleneck in our project which didn't allow us to move forward with the coding or development of the project. We tried many different methods of connecting the raspberry pi to the infrared sensor, but none of them worked we eventually found out that it was the code that wasn't working, so we changed the code and the way the cables were set up to go with the code and it worked perfectly. This bottleneck took up most of our time over the past few weeks. 
+We discovered that the code for the infrared sensor we were using was not working and we thought that it was the equipment so we changed everything but eventually found out what the issue was. Now that it's fixed we are moving on fast it was a huge bottleneck in our project which didn't allow us to move forward with the coding or development of the project. We tried many different methods of connecting the raspberry pi to the infrared sensor, we changed the wires, the infrared, the breadboard and many more. It still did not change it but we eventually found out that it was the code that wasn't working, so we changed the code and the way the cables were set up to go with the code and it worked perfectly. This bottleneck took up most of our time over the past first weeks. 
 
 ## Design
 
