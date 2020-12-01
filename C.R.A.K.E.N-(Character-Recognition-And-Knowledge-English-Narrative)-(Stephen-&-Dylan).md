@@ -151,3 +151,13 @@ The primary focus of Sprint 3 is to create and implement our syllable segmentati
 # Design:
 
 # Testing:
+
+# Sprint 4: Firebase App Setup 
+
+# Discover:
+
+
+
+# Design:
+
+# Testing:
