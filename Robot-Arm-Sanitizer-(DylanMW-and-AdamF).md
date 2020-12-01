@@ -33,3 +33,4 @@ With this code, the arm will move in a endless loop that has a range of motions 
 * We then encountered a fourth problem which was the result of our own relentless and passionate testing abilities, which led to the premature death of several batteries.
 
 ## Evaluation:
+In conclusion over the course of our project we encountered many problems and issues, these of which we overcame through troubleshooting. There is some stuff that we would change if we were to do this project again, such as getting a more suitable arm that fits our needs. The possibility of potentially adding sensors to sense distance to the table. With these sensors the arm would be much easier to work with as it would be able to stop before hitting the table.  
