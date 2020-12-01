@@ -37,6 +37,9 @@ I used 4 components and breadboard to accomplish my code. The four components we
 Having my hardware wired correctly is all well and good, however I needed to create a code which tested each individual component, so I created the code below.
 
 ![](https://raw.githubusercontent.com/STJRush/toast/6ba05ed93a622cb259806e6027adb2f27e20a739/images/EF3BA217-09E6-42E3-802C-77FB25D101D3.jpeg)
+![](https://raw.githubusercontent.com/STJRush/toast/6ba05ed93a622cb259806e6027adb2f27e20a739/images/5AB66798-B252-4E10-BFEB-B8C2643A9BFD.jpeg)
+![](https://raw.githubusercontent.com/STJRush/toast/6ba05ed93a622cb259806e6027adb2f27e20a739/images/4354D55A-CD01-47FE-AC77-EBCF3409B3F1.jpeg)
+![](https://raw.githubusercontent.com/STJRush/toast/6ba05ed93a622cb259806e6027adb2f27e20a739/images/EF3BA217-09E6-42E3-802C-77FB25D101D3.jpeg)
 
 Essentially, the purpose of this code was to create a loop and within the loop was an input statement which allowed to to type in either 'r'. 'g', 'b', or 'u'. each of which triggered the different components on command. Once this code was completed, I concluded that my hardware was all fully functioning and it was time to move on to the programming section of my project.
 
