@@ -24,6 +24,7 @@ We wanted to check the people coming in with the ultrasonic sensor and use then 
 
 _DEVELOP_(coding and implementation)
 WE made our first proto type using an ultrasonic sensor and an light sensor and a buzzer to buzz if they don't use the hand sanitizer  
+https://mail.google.com/mail/u/0?ui=2&ik=9d14ab84bb&attid=0.1&permmsgid=msg-f:1684883307388838938&th=1761e870f0e5a41a&view=fimg&sz=s0-l75-ft&attbid=ANGjdJ-W_qFaGI0Sf4Mdvb842XRS9CWv_soitY-38l3sXOEkgLCwMWTOqq4mAE7ujByZhmy_LprSaGqL1KNqc5gOAGOGISUfQBXtFUtrGwh7QsN5fCilvqEw_W8n0Kg&disp=emb
 
 _TESTING_(evaluation)
 
