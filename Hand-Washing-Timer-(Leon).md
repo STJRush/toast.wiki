@@ -42,4 +42,4 @@ Essentially, the purpose of this code was to create a loop and within the loop w
 
 ## The software
 
-Although I was happy to know that both my individual components were both coded and wired correctly, the most important and subsequently most difficult part of my project was making the individual components work with each other.
+Although I was happy to know that both my individual components were both coded and wired correctly, the most important and subsequently most difficult part of my project was making the individual components work with each other. (Still being worked on)
