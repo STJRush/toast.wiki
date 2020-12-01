@@ -42,3 +42,5 @@ multiple people walking through the door simultaneously
 
 we will then be able to make any adjustments needed and begin testing again
 
+**_FUNCTIONAL TEST_**
+
