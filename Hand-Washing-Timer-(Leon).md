@@ -26,7 +26,7 @@ While of course this version of my project is more simplified and requires less 
 
 ## The hardware
 
-![](https://github.com/STJRush/toast/commit/5ddbfa9d3bf9eb6882365ca4c5fad5a9dacc419a#diff-02041f596fb43c2b4ab7ab5d4fb3d5c9812e6d2d4ce4f461f77564330a3bf65f)
+![](https://raw.githubusercontent.com/STJRush/toast/5ddbfa9d3bf9eb6882365ca4c5fad5a9dacc419a/images/4514279B-4194-4426-8B15-C5C767789C1E.jpeg)
 
 In regards to wiring the hardware, usually one person in the group would do this and the other would start researching and writing the software, however since I did not have a partner, I had to make sure that my hardware was fully functioning before beginning the software. 
 
