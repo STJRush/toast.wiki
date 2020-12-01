@@ -117,8 +117,11 @@ The new more thorough tests were designed with accuracy in mind, (Yes finally en
 
 # Testing (Evaluation)
 ### Summary
+Well....at least some things work. We threw everything including the kitchen sink at C.R.A.K.E.N and the performance was on par with what he had expected. Despite some minor issues regarding grammar in some of the paragraph tests we seen no massive issues. 
 
 ### Paragraph Test
+
+The paragraph test was our first long format test. Written with large and spaced out font we had high expectations for the performance of C.R.A.K.E.N processing system. 
 
 ![Paragraph](https://raw.githubusercontent.com/STJRush/toast/master/images/testocr.png)
 
