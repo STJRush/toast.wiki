@@ -24,7 +24,7 @@ Being able to completely change the direction of the project like this is the ma
 
 While of course this version of my project is more simplified and requires less software development, once this is a working prototype, it will be much easier for me to alter it and make it more advanced since the foundation of the code will already be in place.
 
-##The hardware
+## The hardware
 
 In regards to wiring the hardware, usually one person in the group would do this and the other would start researching and writing the software, however since I did not have a partner, I had to make sure that my hardware was fully functioning before beginning the software. 
 
