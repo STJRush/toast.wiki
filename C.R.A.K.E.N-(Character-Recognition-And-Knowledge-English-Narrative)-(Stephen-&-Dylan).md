@@ -8,6 +8,7 @@ C.R.A.K.E.N is an OCR (Optical Character Recognition) device to assist people wi
   <img src="https://github.com/STJRush/toast/blob/master/images/kraken.png" alt="drawing" width="100" />
 
 </p>
+C.R.A.K.E.N is effective and useful to students because if a student has dyslexia sometimes they can have difficulty reading, including reading aloud, problems spelling, mispronounce names or words or they can have problems retrieving words, Difficulty seeing (and occasionally hearing) similarities and differences in letters and words. C.R.A.K.E.N focuses on the struggle of reading and breaks up the words which will enable the student to read easier with fewer mistakes. It should also allow them to relax a little and read smoother.
 
 # Key:
 Programming much like rocket science has way too many acronyms to count, like what's a COPV or MVac-1D anyway? So here's a short and helpful key:
