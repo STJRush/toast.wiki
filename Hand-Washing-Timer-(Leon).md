@@ -26,6 +26,8 @@ While of course this version of my project is more simplified and requires less 
 
 ## The hardware
 
+![](images/4514279B-4194-4426-8B15-C5C767789C1E.jpeg)
+
 In regards to wiring the hardware, usually one person in the group would do this and the other would start researching and writing the software, however since I did not have a partner, I had to make sure that my hardware was fully functioning before beginning the software. 
 
 I used 4 components and breadboard to accomplish my code. The four components were 2 LED’s, a buzzer and, ultrasonic sensor and a **LOT** of male-male wires. Wiring the LED's and buzzer did not prove to be very difficult, however I struggled to find a version online that had a good ultrasonic sensor wiring setup, so the wiring process took longer than expected, however I found a very simplified version that worked perfectly well for hardware and now I have all of my hardware working fully.
