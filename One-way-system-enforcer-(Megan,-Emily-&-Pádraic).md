@@ -7,7 +7,11 @@ We researched other projects simular to to ours that other people had made. We a
 ## Design 
 We set up the wiring for the project and wrote out seperate codes for the ultrasonic sensor and the buzzer to make sure both were working properly. We also drew a rough sketch of what it should look like. (Add Emilys drawing)
 ## Develop 
-We ended up with a working ultrasonic sensor and a working buzzer. At first they did not work together but by creating the input zap1 and zap2 they now work in pefect harmony.(Add photo of set up)
+We ended up with a working ultrasonic sensor and a working buzzer. At first they did not work together but by creating the input zap1 and zap2 they now work in pefect harmony.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/STJRush/toast/master/images/IMG_2340.JPG" alt="drawing" width="100" />
+
+</p>
 ## Testing 
 Both the ultrasonic sensor and the buzzer are both up and running and now work together. The ultrasonic sensor however tends to throw up random numbers sometimes too despite working well most of the time.
 # Sprint/Cycle 2
