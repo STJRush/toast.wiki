@@ -9,7 +9,7 @@ We set up the wiring for the project and wrote out seperate codes for the ultras
 ## Develop 
 We ended up with a working ultrasonic sensor and a working buzzer. At first they did not work together but by creating the input zap1 and zap2 they now work in pefect harmony.
 <p align="center">
-  <img src="https://raw.githubusercontent.com/STJRush/toast/master/images/IMG_2340.JPG" alt="drawing" width="100" />
+  <img src="https://raw.githubusercontent.com/STJRush/toast/master/images/IMG_2340.JPG" alt="drawing" width="600" />
 
 </p>
 ## Testing 
