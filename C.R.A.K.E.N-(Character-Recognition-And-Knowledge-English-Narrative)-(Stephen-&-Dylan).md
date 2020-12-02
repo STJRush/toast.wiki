@@ -142,6 +142,10 @@ The paragraph test was our first long format test. Written with large and spaced
 
 ![lioif](https://raw.githubusercontent.com/STJRush/toast/master/images/poem1.0.png)
 
+### GD Library Bug
+
+We finally figured out the reason as to why the spacing was so messed up!! Only problem is that it’d an issue with Google Tesseracts internal use of the GD Graphics Library software for server side processing. 
+
 # Sprint 3: Syllable Installation and Preliminary Test 
 
 # Discover:
