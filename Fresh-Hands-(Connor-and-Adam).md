@@ -48,6 +48,11 @@ we will then be able to make any adjustments needed and begin testing again
 
 We did a functional test with our ultrasonic sensor to see if it works.
 
- it did work well and it measured the distance between the door frame successfully.
+it did work well and it measured the distance between the door frame successfully.
+
+**_Infrared sensor_**
+
+We did a functional test with our Infrared sensor to see if it works.
+
 
 
