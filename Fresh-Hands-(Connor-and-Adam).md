@@ -43,4 +43,8 @@ multiple people walking through the door simultaneously
 we will then be able to make any adjustments needed and begin testing again
 
 **_FUNCTIONAL TEST_**
+**Ultrasonic sensor**
+We did a functional test with our ultrasonic sensor to see if it works.
+it did work well and it measured the distance between the door frame successfully.
+
 
