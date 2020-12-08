@@ -13,8 +13,10 @@ Due to COVID-19 masks and other facial coverings have become quite common place 
 ### Discover (Investigation/Planning)
 We had the idea to use LEDs for this because they are easy to customize therefore a lot easier to tailor to our users preferences.We began our project by researching different methods for lighting up our mask. As well as look into the growing industry of light up fashion.
 
-![](https://github.com/STJRush/toast/blob/master/images/Waterproof-Snowboard-Ski-LED-Costume1.gif?raw=true)
-![](https://github.com/STJRush/toast/blob/master/images/rainbow2.gif?raw=true)
+<img src="https://github.com/STJRush/toast/blob/master/images/Waterproof-Snowboard-Ski-LED-Costume1.gif?raw=true">
+<img src="https://github.com/STJRush/toast/blob/master/images/rainbow2.gif?raw=true" height="200">
+
+
 ### Design
 While brainstorming we went through several iterations of what our mask would look like and then created a sample drawing of what we hope our final design will become.
 ![](https://raw.githubusercontent.com/STJRush/toast/master/images/GettyImages-1224326069-645x645.jpg)
