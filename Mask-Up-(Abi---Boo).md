@@ -15,6 +15,8 @@ We had the idea to use LEDs for this because they are easy to customize therefor
 
 <img src="https://github.com/STJRush/toast/blob/master/images/Waterproof-Snowboard-Ski-LED-Costume1.gif?raw=true">
 <img src="https://github.com/STJRush/toast/blob/master/images/rainbow2.gif?raw=true" height="250">
+<img src="https://github.com/STJRush/toast/blob/master/images/LED%20Dress.gif?raw=true" height="250">
+
 
 
 ### Design
