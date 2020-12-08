@@ -11,7 +11,7 @@ We went with the agile development methodology, which is the best for us because
 ### Define
 With the rise of COVID-19, masks have become part of all of our daily lives, because of this it can sometimes be very difficult to to understand what people are are saying and feeling, this poses an even greater challenge to those who are neurodivergent who rely on facial expressions to understand the sentiment behind peoples words. We as a team wanted to create something to combat this issue as well as bring some much needed light into this dark time.
 ### Discover (Investigation/Planning)
-We had the idea to use LEDs for this because they are easy to customize therefore a lot easier to tailor to our users preferences.We began our project by researching different methods for lighting up our mask. As well as look into the growing industry of light up fashion.
+We began our research by looking into the growing industry combining technology and clothing, LED Fashion. We settled on using LED's because of their level of customization, making it quite easy to tailor the mask to our users needs and personality, making it a truly unique product.
 
 <img src="https://github.com/STJRush/toast/blob/master/images/Waterproof-Snowboard-Ski-LED-Costume1.gif?raw=true" height="300">
 <img src="https://github.com/STJRush/toast/blob/master/images/rainbow2.gif?raw=true" height="300">
