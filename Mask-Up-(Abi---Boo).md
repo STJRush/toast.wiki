@@ -18,8 +18,8 @@ We began our research by looking into the growing industry combining technology 
 <img src="https://github.com/STJRush/toast/blob/master/images/LED%20Dress.gif?raw=true" height="300">
 
 
-
 ### Design
+After brainstorming and investigating through multiple designs
 While brainstorming we went through several iterations of what our mask would look like and then created a sample drawing of what we hope our final design will become.
 ![](https://raw.githubusercontent.com/STJRush/toast/master/images/GettyImages-1224326069-645x645.jpg)
 ### Develop
