@@ -35,4 +35,4 @@ With this code, the arm will move in a endless loop that has a range of motions 
 ## Evaluation:
 In conclusion over the course of our project we encountered many problems and issues, these of which we overcame through troubleshooting. There is some stuff that we would change if we were to do this project again, such as getting a more suitable arm that fits our needs. The possibility of potentially adding sensors to sense distance to the table. With these sensors the arm would be much easier to work with as it would be able to stop before hitting the table.  
 
-![https://streamable.com/zvkg0u](https://streamable.com/zvkg0u)
+<div style="width: 100%; height: 0px; position: relative; padding-bottom: 56.250%;"><iframe src="https://streamable.com/e/zvkg0u" frameborder="0" width="100%" height="100%" allowfullscreen style="width: 100%; height: 100%; position: absolute;"></iframe></div>
