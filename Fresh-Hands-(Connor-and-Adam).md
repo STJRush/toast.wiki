@@ -54,5 +54,11 @@ it did work well and it measured the distance between the door frame successfull
 
 We did a functional test with our Infrared sensor to see if it works.
 
+**_Testing_**
+
+We taped our raspberry pi to a sanitizer to field test our project
+
+we then had a person walk past without using the sanitizer and the buzzer signaled that they didn't use it. 
+
 
 
